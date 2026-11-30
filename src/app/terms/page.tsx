@@ -35,7 +35,7 @@ export default function TermsPage() {
           <section>
             <h2>1. Acceptance</h2>
             <p>By using prompttechies.in or taking part in Prompt Techies events and programs, you agree to these terms. If you do not agree, please do not use the site.</p>
-            <p className="mt-3">Prompt Techies is operated by Prompt Techies Private Limited, Hyderabad, Telangana, India.</p>
+            <p className="mt-3">Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, Hyderabad, Telangana, India.</p>
           </section>
           <section>
             <h2>2. Our services</h2>
