@@ -16,9 +16,9 @@ import {localBusinessSchema, saahilSchema, generateWebPageSchema } from '@/data/
 
 export const metadata = buildMetadata({
   title: 'Prompt Techies | AI Workshops, Hackathons & Software',
-  description: 'Prompt Techies (PROMPTTECHIES PRIVATE LIMITED), Hyderabad: AI workshops, hackathons, software development and internships for students and startups.',
+  description: 'Prompt Techies (Prompt Techies Private Limited), Hyderabad: AI workshops, hackathons, software development and internships for students and startups.',
   path: '',
-  keywords: ['Prompt Techies', 'PROMPTTECHIES PRIVATE LIMITED', 'Prompt Techies Pvt Ltd', 'AI Workshops', 'Hackathons', 'Software Development', 'Startup Incubation', 'Student Innovation', 'AI Education', 'DPIIT recognized'],
+  keywords: ['Prompt Techies', 'Prompt Techies Private Limited', 'AI Workshops', 'Hackathons', 'Software Development', 'Startup Incubation', 'Student Innovation', 'AI Education', 'DPIIT recognized'],
 });
 
 export default function Home() {
