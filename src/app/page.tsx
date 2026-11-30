@@ -18,7 +18,7 @@ export const metadata = buildMetadata({
   title: 'Prompt Techies | AI Workshops, Hackathons & Software',
   description: 'Prompt Techies (PROMPTTECHIES PRIVATE LIMITED), Hyderabad: AI workshops, hackathons, software development and internships for students and startups.',
   path: '',
-  keywords: ['Prompt Techies', 'PROMPTTECHIES PRIVATE LIMITED', 'AI Workshops', 'Hackathons', 'Software Development', 'Startup Incubation', 'Student Innovation', 'AI Education', 'DPIIT recognized'],
+  keywords: ['Prompt Techies', 'PROMPTTECHIES PRIVATE LIMITED', 'AI Workshops', 'Hackathons', 'Software Development', 'Startup Incubation', 'Student Innovation', 'AI Education'],
 });
 
 export default function Home() {

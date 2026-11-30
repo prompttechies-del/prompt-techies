@@ -11,15 +11,15 @@ import {allPeopleSchemas, generateWebPageSchema, generateBreadcrumbSchema } from
 
 export const metadata = buildMetadata({
   title: 'About Prompt Techies (PROMPTTECHIES PRIVATE LIMITED) | Mission & Vision',
-  description: 'Prompt Techies (PROMPTTECHIES PRIVATE LIMITED), Hyderabad, is a DPIIT-recognized startup bridging academia and industry through AI and innovation.',
+  description: 'Prompt Techies (PROMPTTECHIES PRIVATE LIMITED), Hyderabad, is a technology and innovation startup bridging academia and industry through AI and innovation.',
   path: '/about',
-  keywords: ['Prompt Techies Founder', 'Saahil Zameer Shaik', 'DPIIT-recognized Startup', 'Student Innovation Ecosystem', 'Technology Community'],
+  keywords: ['Prompt Techies Founder', 'Saahil Zameer Shaik', 'Student Innovation Ecosystem', 'Technology Community'],
 });
 
 export default function AboutPage() {
   const webpageSchema = generateWebPageSchema(
     "About Prompt Techies",
-    "Discover the mission of Prompt Techies. We are a DPIIT-recognized startup dedicated to bridging the gap between academia and industry through AI and innovation.",
+    "Discover the mission of Prompt Techies. We are a startup dedicated to bridging the gap between academia and industry through AI and innovation.",
     "/about"
   );
   
@@ -91,7 +91,7 @@ export default function AboutPage() {
                   We saw countless ambitious learners with brilliant ideas, but without the guidance, community, or practical experience to bring those ideas to life. We decided to build the exact ecosystem we wished we had when we started.
                 </p>
                 <p>
-                  What started as a small community of tech enthusiasts quickly evolved into a DPIIT-recognized startup, dedicated to bridging the gap between academia and industry. Today, we empower students to move beyond textbooks and build products that solve real-world problems.
+                  What started as a small community of tech enthusiasts quickly evolved into a startup dedicated to bridging the gap between academia and industry. Today, we empower students to move beyond textbooks and build products that solve real-world problems.
                 </p>
               </div>
             </div>

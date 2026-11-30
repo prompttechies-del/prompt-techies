@@ -287,33 +287,6 @@ export default function Footer() {
             <p className="text-xs text-white/50 leading-relaxed max-w-xs">
               Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, Hyderabad. Building the AI Infrastructure of Tomorrow. Engineering intelligent technology that empowers businesses, developers, and enterprises.
             </p>
-
-            <div className="flex flex-col gap-2 mt-1">
-              <p className="premium-logo-font font-bold bg-gradient-to-r from-[#00c8ff] via-[#004bff] to-[#00c8ff] bg-clip-text text-transparent text-[11px] uppercase leading-[1.8] mb-1">Government Recognitions & Registrations</p>
-              <div className="flex flex-wrap gap-3 mt-2">
-                <div className="flex items-center justify-center bg-white/5 border border-white/10 rounded-xl px-4 py-3 w-fit liquid-glass">
-                  <Image width={120} height={40} 
-                    src="/logo_msme.png" 
-                    alt="MSME" 
-                    className="h-10 w-auto max-w-none object-contain brightness-100" 
-                  />
-                </div>
-                <div className="flex items-center justify-center bg-white/5 border border-white/10 rounded-xl px-4 py-3 w-fit liquid-glass">
-                  <Image width={120} height={40} 
-                    src="/logo_mca.png" 
-                    alt="Ministry of Corporate Affairs" 
-                    className="h-10 w-auto max-w-none object-contain brightness-100" 
-                  />
-                </div>
-                <div className="flex items-center justify-center bg-white/5 border border-white/10 rounded-xl px-4 py-3 w-fit liquid-glass">
-                  <Image width={120} height={40} 
-                    src="/logo_dpiit.png" 
-                    alt="DPIIT Startup India" 
-                    className="h-10 w-auto max-w-none object-contain brightness-100" 
-                  />
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* Column 2 - Ecosystem Navigation */}
