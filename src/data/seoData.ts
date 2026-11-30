@@ -5,7 +5,7 @@ export const organizationSchema = {
   "@type": "Organization",
   "@id": `${baseUrl}/#organization`,
   "name": "Prompt Techies",
-  "alternateName": ["PROMPTTECHIES PRIVATE LIMITED", "Prompt Techies Pvt Ltd", "PromptTechies"],
+  "alternateName": ["PROMPTTECHIES PRIVATE LIMITED", "PromptTechies"],
   "legalName": "PROMPTTECHIES PRIVATE LIMITED",
   "url": baseUrl,
   "email": "prompttechies@gmail.com",

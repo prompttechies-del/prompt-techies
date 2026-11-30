@@ -285,7 +285,7 @@ export default function Footer() {
             </div>
             
             <p className="text-xs text-white/50 leading-relaxed max-w-xs">
-              Prompt Techies is a brand of PROMPTTECHIES PRIVATE LIMITED, Hyderabad. Building the AI Infrastructure of Tomorrow. Engineering intelligent technology that empowers businesses, developers, and enterprises.
+              Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, Hyderabad. Building the AI Infrastructure of Tomorrow. Engineering intelligent technology that empowers businesses, developers, and enterprises.
             </p>
 
             <div className="flex flex-col gap-2 mt-1">
