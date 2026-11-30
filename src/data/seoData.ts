@@ -24,7 +24,7 @@ export const organizationSchema = {
   "image": `${baseUrl}/og-image.jpg`,
   "description": "Prompt Techies is an AI-first technology company focused on building intelligent software, AI-powered products, automation solutions, developer platforms, and innovation-driven digital experiences.",
   "foundingLocation": "India",
-  "award": ["DPIIT Recognized Startup", "MSME Registered Company"],
+  "award": ["MSME Registered Company"],
   "sameAs": [
     "https://www.linkedin.com/company/prompt-techies/",
     "https://twitter.com/prompttechies",

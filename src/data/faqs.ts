@@ -25,7 +25,7 @@ export const generalFaqs: FaqItem[] = [
   },
   {
     q: 'What is PROMPTTECHIES PRIVATE LIMITED?',
-    a: 'Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, the registered company headquartered in Hyderabad, Telangana. It is recognised under DPIIT (Startup India) and registered as an MSME. The recognition logos are shown in the website footer.',
+    a: 'Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, the registered company headquartered in Hyderabad, Telangana. It is registered as an MSME.',
   },
   {
     q: 'Where are you located?',
