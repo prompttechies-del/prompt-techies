@@ -29,7 +29,7 @@ function Slide({
     <section
       id={`slide-${n}`}
       aria-labelledby={`slide-${n}-title`}
-      className={`relative min-h-screen flex items-center px-6 py-24 border-b border-white/5 ${alt ? 'bg-[#121212]' : 'bg-[#0a0a0a]'}`}
+      className={`relative min-h-screen flex items-center px-6 py-24 border-b border-white/5 ${alt ? 'bg-black/20' : 'bg-transparent'}`}
     >
       <div className="w-full max-w-[1200px] mx-auto">
         <div className="flex items-center gap-4 mb-6">
@@ -49,7 +49,7 @@ function Slide({
 
 function Card({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="p-8 bg-[#121212] border border-white/5 rounded-[32px] hover:border-[#004bff]/30 transition-colors">
+    <div className="p-8 bg-[#121212]/70 backdrop-blur-md border border-white/5 rounded-[32px] hover:border-[#004bff]/30 transition-colors">
       <h3 className="text-xl font-bold text-white mb-3">{title}</h3>
       <div className="text-base text-gray-400 leading-relaxed">{children}</div>
     </div>
@@ -79,15 +79,32 @@ export default function PitchPage() {
   ]);
 
   return (
-    <main id="main" className="flex-1 bg-[#0a0a0a]">
+    <main id="main" className="relative flex-1 bg-black">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webpageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
+      {/* Same background as the site footer, fixed behind every slide */}
+      <div aria-hidden="true" className="fixed inset-0 z-0 pointer-events-none bg-black bg-cover bg-center" style={{ backgroundImage: "url('/featured_bg.png')" }}>
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          poster="/featured_bg.png"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_115001_bcdaa3b4-03de-47e7-ad63-ae3e392c32d4.mp4"
+          className="absolute inset-0 w-full h-full object-cover motion-reduce:hidden"
+        />
+        <div className="absolute inset-0 bg-black/65" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.04)_0%,transparent_60%)]" />
+      </div>
+
+      <div className="relative z-10">
       {/* Slide 1: company and target customers */}
       <section
         id="slide-1"
         aria-labelledby="slide-1-title"
-        className="relative min-h-screen flex items-center px-6 pt-32 pb-24 bg-[#121212] border-b border-white/5"
+        className="relative min-h-screen flex items-center px-6 pt-32 pb-24 border-b border-white/5"
       >
         <Breadcrumbs items={[{ name: 'Pitch Deck' }]} />
         <div className="w-full max-w-[1200px] mx-auto">
@@ -130,7 +147,7 @@ export default function PitchPage() {
       <Slide n={3} kicker="How it works" title="One pipeline from idea to verified, deployed product." alt>
         <ol className="grid grid-cols-1 md:grid-cols-5 gap-4">
           {PIPELINE.map((p, i) => (
-            <li key={p.step} className="p-6 bg-[#0a0a0a] border border-white/5 rounded-[24px]">
+            <li key={p.step} className="p-6 bg-black/60 backdrop-blur-md border border-white/5 rounded-[24px]">
               <div className="w-10 h-10 bg-[#004bff]/10 rounded-xl flex items-center justify-center mb-4 text-[#004bff] font-bold">
                 {i + 1}
               </div>
@@ -148,7 +165,7 @@ export default function PitchPage() {
       {/* Slide 4: demo */}
       <Slide n={4} kicker="Demo" title="What a Proof-of-Build record looks like.">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-          <div className="p-8 bg-[#121212] border border-[#004bff]/30 rounded-[32px] shadow-2xl">
+          <div className="p-8 bg-[#121212]/70 backdrop-blur-md border border-[#004bff]/30 rounded-[32px] shadow-2xl">
             <div className="flex items-center justify-between mb-6">
               <span className="text-xs font-bold uppercase tracking-widest text-[#00c8ff]">Proof-of-Build record</span>
               <span className="text-xs text-white/50">Sample</span>
@@ -157,7 +174,7 @@ export default function PitchPage() {
             <p className="text-sm text-gray-400 mb-6">RAG chatbot · 3-member team · evaluated on 120 hidden test cases</p>
             <dl className="grid grid-cols-2 gap-4 mb-6">
               {METRICS.map((m) => (
-                <div key={m.label} className="p-4 bg-[#0a0a0a] rounded-2xl border border-white/5">
+                <div key={m.label} className="p-4 bg-black/60 rounded-2xl border border-white/5">
                   <dt className="text-xs text-white/50 mb-1">{m.label}</dt>
                   <dd className="text-2xl font-bold text-white">{m.value}</dd>
                 </div>
@@ -209,7 +226,7 @@ export default function PitchPage() {
       <Slide n={7} kicker="Team & links" title="The team building Proof-of-Build." alt>
         <ul className="grid grid-cols-2 md:grid-cols-5 gap-4 mb-12">
           {MEMBERS.slice(0, 5).map((m) => (
-            <li key={m.name} className="p-5 bg-[#0a0a0a] border border-white/5 rounded-[24px]">
+            <li key={m.name} className="p-5 bg-black/60 backdrop-blur-md border border-white/5 rounded-[24px]">
               <p className="text-base font-bold text-white">{m.name}</p>
               <p className="text-xs text-gray-400 mt-1">{m.position}</p>
             </li>
@@ -218,17 +235,17 @@ export default function PitchPage() {
         <h3 className="text-xl font-bold text-white mb-4">Programs we run today</h3>
         <ul className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
           <li>
-            <Link href="/hackathons" className="block p-5 bg-[#0a0a0a] border border-white/5 rounded-[24px] text-white hover:border-[#004bff]/30">
+            <Link href="/hackathons" className="block p-5 bg-black/60 backdrop-blur-md border border-white/5 rounded-[24px] text-white hover:border-[#004bff]/30">
               Campus hackathons with hiring partners →
             </Link>
           </li>
           <li>
-            <Link href="/events" className="block p-5 bg-[#0a0a0a] border border-white/5 rounded-[24px] text-white hover:border-[#004bff]/30">
+            <Link href="/events" className="block p-5 bg-black/60 backdrop-blur-md border border-white/5 rounded-[24px] text-white hover:border-[#004bff]/30">
               Prompt Techies Innovation Summit 2026 →
             </Link>
           </li>
           <li>
-            <Link href="/case-studies" className="block p-5 bg-[#0a0a0a] border border-white/5 rounded-[24px] text-white hover:border-[#004bff]/30">
+            <Link href="/case-studies" className="block p-5 bg-black/60 backdrop-blur-md border border-white/5 rounded-[24px] text-white hover:border-[#004bff]/30">
               Startup Node: idea to MVP →
             </Link>
           </li>
@@ -243,7 +260,11 @@ export default function PitchPage() {
         </div>
       </Slide>
 
-      <Footer />
+      </div>
+
+      <div className="relative z-10">
+        <Footer />
+      </div>
     </main>
   );
 }
