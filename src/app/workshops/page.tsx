@@ -5,30 +5,30 @@ import { workshopsFaqs } from '@/data/faqs';
 
 const TITLE = 'AI Workshops for Colleges & TPOs | Prompt Techies';
 const DESCRIPTION =
-  'Hands-on AI, Generative AI, web development and placement-readiness workshops for colleges. We work with TPOs and HODs to run on-campus training across India.';
+  'Hands-on AI and emerging-tech workshops, bootcamps and hackathons for colleges. Prompt Techies works with TPOs, HODs and student clubs to build innovation on campus.';
 const PATH = '/workshops';
 
 const cards = [
-  { title: 'Generative AI & Prompt Engineering', desc: 'Students learn how large language models work and build real tools with ChatGPT, Gemini and open-source models.', points: ['Prompt engineering', 'AI tools for productivity', 'Mini AI project'] },
-  { title: 'AI & Machine Learning Foundations', desc: 'Python, data handling and core ML concepts taught through small, practical projects.', points: ['Python for AI', 'ML models end to end', 'Project demo day'] },
-  { title: 'Full-Stack Web Development', desc: 'Students build and deploy a live website or web app during the workshop.', points: ['HTML, CSS, JavaScript, React', 'Backend and databases', 'Deploy to the cloud'] },
-  { title: 'Placement Readiness', desc: 'Workshops built with your Training & Placement Cell to prepare students for interviews and internships.', points: ['Resume, GitHub and LinkedIn', 'Aptitude and coding practice', 'Mock interviews'] },
-  { title: 'Ideation & Startup Bootcamp', desc: 'From problem to prototype: students validate an idea and pitch it to mentors.', points: ['Design thinking', 'Prototype building', 'Pitch practice'] },
-  { title: 'Faculty Development Programs', desc: 'FDPs that help faculty bring AI tools and project-based learning into the classroom.', points: ['AI in teaching', 'Curriculum projects', 'Hands-on labs'] },
+  { title: 'AI & Emerging Tech Programs', desc: 'Practical learning experiences that introduce students to artificial intelligence, modern development tools, emerging technologies and real-world applications.' },
+  { title: 'Technical Bootcamps', desc: 'Focused, hands-on programs where students learn industry-relevant skills and apply them by building practical projects.' },
+  { title: 'Innovation Hackathons', desc: 'Challenge-driven events where students form teams, solve meaningful problems, build prototypes and present their solutions.' },
+  { title: 'Coding Challenges', desc: 'Competitive and collaborative technical challenges that strengthen problem-solving, engineering thinking and coding confidence.' },
+  { title: 'Career Readiness', desc: 'Sessions that help students build portfolios, strengthen technical skills and prepare for internships and career opportunities.' },
+  { title: 'Ideation & Startup Bootcamps', desc: 'The complete innovation journey: Problem → Idea → Validation → Prototype → Product → Startup.' },
 ];
 
 const steps = [
   { title: 'Talk to us', desc: 'The TPO, HOD or club coordinator shares the batch, branch and preferred dates.' },
-  { title: 'Custom plan', desc: 'We suggest topics, duration (1 day to 5 days) and format: online, on-campus or hybrid.' },
+  { title: 'Custom plan', desc: 'We suggest topics and a format that fits your academic calendar.' },
   { title: 'Hands-on sessions', desc: 'Our trainers run project-based sessions. Every student builds something.' },
-  { title: 'Certificates & report', desc: 'Students receive participation certificates and the college receives a summary report.' },
+  { title: 'Build & showcase', desc: 'Students present what they built, and the best projects can continue into hackathons and the Startup Node.' },
 ];
 
 export const metadata = buildMetadata({
   title: TITLE,
   description: DESCRIPTION,
   path: PATH,
-  keywords: ['AI workshop for engineering colleges', 'Generative AI workshop for students', 'TPO training partner', 'placement training for colleges Hyderabad', 'faculty development program AI', 'technical workshops for colleges India', 'Prompt Techies workshops'],
+  keywords: ['AI workshop for engineering colleges', 'Generative AI workshop for students', 'TPO training partner', 'placement training for colleges Hyderabad', 'technical workshops for colleges India', 'Prompt Techies workshops'],
 });
 
 export default function WorkshopsPage() {
@@ -38,8 +38,8 @@ export default function WorkshopsPage() {
       eyebrow="For TPOs, HODs, principals & student clubs"
       h1={<>AI Workshops &amp; Bootcamps for <span className="text-[#004bff]">Colleges</span></>}
       intro={[
-        'Prompt Techies runs hands-on AI, Generative AI, web development and placement-readiness workshops for engineering and degree colleges. Every session is project-based, so students leave with something they have built, not just notes.',
-        'We work directly with Training & Placement Officers (TPOs), heads of department and student clubs to plan workshops around your academic calendar and placement goals.',
+        'Prompt Techies runs hands-on AI and emerging-technology workshops and bootcamps for colleges. Every session is project-based, so students leave with something they have built, not just notes.',
+        'We work with Training & Placement Officers (TPOs), heads of department and student clubs to plan programs around your academic calendar and career goals.',
       ]}
       cta={{ label: 'Plan a workshop for your college', href: '/contact' }}
       cardsHeading="Workshop topics"
@@ -48,7 +48,7 @@ export default function WorkshopsPage() {
       stepsHeading="How a campus workshop works"
       steps={steps}
       audienceHeading="Built for"
-      audience={['Training & Placement Officers (TPOs)', 'Heads of Department', 'Principals and deans', 'Student technical clubs', 'IEEE, ACM and CSI chapters', 'Faculty members']}
+      audience={['Training & Placement Officers (TPOs)', 'Heads of Department', 'Principals and deans', 'Student technical clubs', 'IEEE, ACM and CSI chapters', 'Innovation and E-Cells']}
       faqs={workshopsFaqs}
       related={[
         { title: 'Hackathons for Colleges', desc: 'Run an innovation hackathon on campus.', href: '/hackathons' },

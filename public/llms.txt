@@ -1,6 +1,6 @@
 # Prompt Techies (PROMPTTECHIES PRIVATE LIMITED)
 
-> Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, an MSME-registered technology and student-innovation company headquartered in Hyderabad, Telangana, India. It builds websites and web/mobile apps, runs SEO and digital marketing for businesses, builds AI chatbots and automation, and delivers AI workshops, hackathons, bootcamps and placement-readiness programs for colleges across India.
+> Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, an MSME-registered technology and student-innovation company headquartered in Hyderabad, Telangana, India. It is an edtech startup building a student innovation ecosystem: hackathons, AI and technology bootcamps, the Prompt Techies Innovation Summit, career-readiness programs, campus chapters with colleges, and the Startup Node venture-building program.
 
 - Legal name: PROMPTTECHIES PRIVATE LIMITED
 - Brand: Prompt Techies
@@ -12,26 +12,28 @@
 
 ## What Prompt Techies offers
 
-### For businesses and startups
-- Website design and development (Next.js, React, WordPress; mobile-first)
-- Web and mobile app development (MVPs, portals, dashboards, Android/iOS)
-- SEO: technical, on-page and local SEO, Google Business Profile, AI-search visibility
-- Digital marketing: social media, content, Google and Meta ads
-- AI chatbots and workflow automation
-- Branding and UI/UX design
+Prompt Techies is an edtech startup. It is not a course or certificate platform: every program is about building real projects and portfolios.
 
-### For colleges, TPOs and students
-- AI, Generative AI, ML and full-stack web development workshops (1 to 5 days, on campus or online)
-- Placement-readiness workshops with Training & Placement Cells
-- End-to-end campus hackathons and coding contests
-- Faculty development programs and startup bootcamps
+### For students
+- Technical hackathons and coding challenges
+- AI and technology bootcamps (learn by building)
+- Prompt Techies Innovation Summit: meet founders, mentors and industry leaders
+- Career-readiness programs: portfolios, technical skills, internship preparation
+- Startup Node: venture building for student founders, from idea to company
 
-Service area: Hyderabad, Telangana and all of India. Contact for a free consultation or a campus plan.
+### For colleges, TPOs and universities
+- Campus Chapters: long-term innovation partnerships
+- On-campus AI workshops, bootcamps and hackathons
+
+### For companies
+- Sponsor hackathons and reach student developers (Enterprise AI Partnerships)
+
+Based in Hyderabad, Telangana; works with colleges across India.
 
 ## Pages
 
-- [Services](https://prompttechies.in/services): websites, apps, SEO, digital marketing, AI chatbots
-- [AI Workshops for Colleges](https://prompttechies.in/workshops): training for TPOs, HODs and student clubs
+- [What We Offer](https://prompttechies.in/services): hackathons, bootcamps, summit, career readiness, campus chapters, Startup Node
+- [AI Workshops for Colleges](https://prompttechies.in/workshops): AI workshops and bootcamps with TPOs, HODs and student clubs
 - [Hackathons](https://prompttechies.in/hackathons): campus hackathons and coding challenges
 - [About](https://prompttechies.in/about): mission, vision and team
 - [Innovation Programs](https://prompttechies.in/programs): learning, hackathons and the startup roadmap

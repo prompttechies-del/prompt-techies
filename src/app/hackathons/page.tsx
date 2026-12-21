@@ -9,9 +9,9 @@ const DESCRIPTION =
 const PATH = '/hackathons';
 
 const cards = [
-  { title: 'Campus Hackathons', desc: '24-hour or 36-hour on-campus hackathons, run end to end by our team.', points: ['Problem statements', 'Mentors and judges', 'Registration and logistics'] },
+  { title: 'Campus Hackathons', desc: 'On-campus hackathons, run end to end by our team.', points: ['Problem statements', 'Mentors and judges', 'Registration and logistics'] },
   { title: 'AI & GenAI Challenges', desc: 'Themed hackathons where teams build AI-powered solutions to real problems.', points: ['Industry-style problems', 'AI tooling support', 'Demo and pitch'] },
-  { title: 'Coding Contests', desc: 'Competitive programming rounds that help students prepare for placement tests.', points: ['Online or on-campus', 'Leaderboards', 'Certificates'] },
+  { title: 'Coding Contests', desc: 'Competitive programming rounds that help students prepare for placement tests.', points: ['Online or on-campus', 'Leaderboards', 'Placement-style problems'] },
   { title: 'Fresher Hackathons', desc: 'Beginner-friendly events that introduce first-year students to building and teamwork.', points: ['Guided starter kits', 'Team formation', 'Mentor support'] },
   { title: 'Inter-College Events', desc: 'Bring teams from several colleges together for a larger innovation challenge.', points: ['Multi-college outreach', 'Sponsor coordination', 'Final showcase'] },
   { title: 'Sponsor & Partner Tracks', desc: 'Companies can sponsor tracks, set challenges and meet student talent.', points: ['Branded challenges', 'Talent discovery', 'Developer outreach'] },
@@ -21,7 +21,7 @@ const steps = [
   { title: 'Plan', desc: 'Agree on the theme, dates, size and format with your college.' },
   { title: 'Promote', desc: 'We help with problem statements, posters and student registrations.' },
   { title: 'Run', desc: 'Our team handles mentoring, judging and the event day.' },
-  { title: 'Showcase', desc: 'Winners present, everyone gets certificates and the best ideas get follow-up support.' },
+  { title: 'Showcase', desc: 'Winners present, and the best ideas get follow-up support through the Startup Node.' },
 ];
 
 export const metadata = buildMetadata({

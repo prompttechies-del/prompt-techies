@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from 'next/image';
 import LightTunnel from './LightTunnel';
 
@@ -46,25 +45,17 @@ export default function Hero() {
           Welcome to Prompt Techies
         </div>
         <h1 className="flex flex-col items-center justify-center text-3xl md:text-5xl lg:text-7xl font-normal leading-[1.1] mb-6 tracking-tight text-white opacity-0 animate-fade-in-up animation-delay-100">
-          <span>We Build Websites, Apps &amp; AI</span>
+          <span>Built for Developers</span>
           <span className="relative inline-block mt-2 md:mt-0 font-bold md:whitespace-nowrap">
             <span className="bg-gradient-to-r from-[#00c8ff] via-[#004bff] to-[#00c8ff] bg-clip-text text-transparent">
-              and the Developers Behind Them
+              Who Want More Than Just a Degree
             </span>
             <span className="absolute left-0 bottom-[-4px] md:bottom-[-6px] w-full h-[4px] md:h-[6px] bg-gradient-to-r from-[#00c8ff] via-[#004bff] to-[#00c8ff] rounded-full"></span>
           </span>
         </h1>
         <p className="text-sm md:text-base lg:text-lg font-normal text-gray-400 max-w-2xl mx-auto leading-relaxed px-4 opacity-0 animate-fade-in-up animation-delay-200">
-          Prompt Techies is a Hyderabad tech company. We design and build websites and apps and grow them with SEO and digital marketing for businesses, and we run AI workshops and hackathons that turn students into builders.
+          From AI-powered solutions to startup acceleration, Prompt Techies bridges the gap between learning and building, helping developers create, launch, and grow meaningful technology.
         </p>
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-3 opacity-0 animate-fade-in-up animation-delay-300">
-          <Link href="/services" className="inline-flex min-h-11 items-center px-6 py-3 rounded-full bg-[#004bff] text-white text-sm font-bold hover:bg-[#003cb3] transition-colors">
-            Start a Project
-          </Link>
-          <Link href="/workshops" className="inline-flex min-h-11 items-center px-6 py-3 rounded-full border border-white/20 text-white text-sm font-bold hover:bg-white/10 transition-colors">
-            Workshops for Colleges
-          </Link>
-        </div>
       </div>
 
       {/* Hero Image Card - No Frame */}

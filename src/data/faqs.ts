@@ -93,32 +93,24 @@ export const businessFaqs: FaqItem[] = [
 
 export const servicesFaqs: FaqItem[] = [
   {
-    q: 'What services does Prompt Techies offer?',
-    a: 'Prompt Techies offers website design and development, web and mobile app development, search engine optimisation (SEO), digital marketing, AI chatbots and automation, and branding and UI/UX design for businesses, startups and colleges.',
+    q: 'What does Prompt Techies offer students?',
+    a: 'Prompt Techies runs technical hackathons, AI and technology bootcamps, the Prompt Techies Innovation Summit, career-readiness programs, campus chapters and the Startup Node venture-building program.',
   },
   {
-    q: 'Where is Prompt Techies located, and do you work with clients outside Hyderabad?',
-    a: `Our office is in ${SITE.address.city}, ${SITE.address.region}. We work with clients across India, and most projects run fully online with regular video calls.`,
+    q: 'Is Prompt Techies an edtech startup?',
+    a: 'Yes. Prompt Techies is an edtech startup based in Hyderabad, building a student innovation ecosystem where students learn emerging technologies by building real projects.',
   },
   {
-    q: 'How much does a website or app cost?',
-    a: 'It depends on the number of pages, features and integrations. After a free consultation we send a fixed quote and timeline, so you know the cost before any work starts.',
+    q: 'Who can join Prompt Techies programs?',
+    a: 'Students, early-stage builders, developers and founders. You do not need to be from a specific college or branch. If you want to learn, build and collaborate, you can get started through our registration form.',
   },
   {
-    q: 'How long does it take to build a website?',
-    a: 'A business website or landing page usually takes 1 to 3 weeks. Web apps, mobile apps and e-commerce stores take longer; we share a milestone plan in the proposal.',
+    q: 'Is Prompt Techies a course or certificate platform?',
+    a: 'No. Our philosophy goes beyond earning certificates. We focus on real projects, strong portfolios and real experience through hackathons, bootcamps, mentorship and startup building.',
   },
   {
-    q: 'Can you help my business show up on Google and in AI search tools like ChatGPT?',
-    a: 'Yes. Our SEO service covers technical SEO, page speed, keyword-focused content, structured data and Google Business Profile, which helps you rank on Google and makes your business easier for AI assistants such as ChatGPT, Gemini and Perplexity to find and cite.',
-  },
-  {
-    q: 'Do you provide support after launch?',
-    a: 'Yes. We offer maintenance, updates, hosting support, and ongoing SEO and marketing so your website keeps improving after launch.',
-  },
-  {
-    q: 'How do I start a project with Prompt Techies?',
-    a: `Send us a message through the Contact page, email ${SITE.email} or call ${SITE.phone}. We reply ${SITE.responseTime} to book a free consultation.`,
+    q: 'How do I get started?',
+    a: `Use the Get Started button, follow our Instagram page for event announcements, or contact us at ${SITE.email} or ${SITE.phone}.`,
   },
 ];
 
@@ -129,15 +121,11 @@ export const workshopsFaqs: FaqItem[] = [
   },
   {
     q: 'What topics do your college workshops cover?',
-    a: 'Generative AI and prompt engineering, AI and machine learning foundations, full-stack web development, placement readiness, ideation and startup building, and faculty development programs. Topics can be combined into a multi-day bootcamp.',
+    a: 'AI and emerging-tech programs, technical bootcamps, innovation hackathons, coding challenges, career readiness, and ideation and startup bootcamps. Topics can be combined into a longer bootcamp.',
   },
   {
-    q: 'How long is a workshop, and is it online or on campus?',
-    a: 'Workshops run from a single day to a five-day bootcamp. We run them on campus, online or in a hybrid format, depending on what suits your college.',
-  },
-  {
-    q: 'Do students get certificates?',
-    a: 'Yes. Participants receive certificates of participation, and the college receives a short summary of the sessions and student projects.',
+    q: 'How long is a workshop?',
+    a: 'Duration and format depend on the program and your academic calendar. We plan this with your college before the workshop.',
   },
   {
     q: 'How does a TPO book a workshop?',
@@ -156,7 +144,7 @@ export const hackathonsFaqs: FaqItem[] = [
   },
   {
     q: 'How long does a hackathon last?',
-    a: 'Most campus hackathons run for 24 or 36 hours. Coding contests and shorter challenges can be completed in a few hours.',
+    a: 'It depends on the event. We plan the format and duration with each college, from short coding challenges to longer build-and-pitch hackathons.',
   },
   {
     q: 'Can companies sponsor a hackathon?',
