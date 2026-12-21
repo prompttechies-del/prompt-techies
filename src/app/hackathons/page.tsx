@@ -1,41 +1,64 @@
-import Footer from "@/components/Footer";
+import SeoLanding from '@/components/SeoLanding';
 import { buildMetadata } from '@/lib/seo';
-import {generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
+import { generateWebPageSchema, generateBreadcrumbSchema, generateServiceSchema } from '@/data/seoData';
+import { hackathonsFaqs } from '@/data/faqs';
+
+const TITLE = 'Hackathons for Colleges & Students in India | Prompt Techies';
+const DESCRIPTION =
+  'End-to-end hackathons and coding challenges for colleges: problem statements, mentors, judging and the event day. Students build, pitch and get noticed.';
+const PATH = '/hackathons';
+
+const cards = [
+  { title: 'Campus Hackathons', desc: '24-hour or 36-hour on-campus hackathons, run end to end by our team.', points: ['Problem statements', 'Mentors and judges', 'Registration and logistics'] },
+  { title: 'AI & GenAI Challenges', desc: 'Themed hackathons where teams build AI-powered solutions to real problems.', points: ['Industry-style problems', 'AI tooling support', 'Demo and pitch'] },
+  { title: 'Coding Contests', desc: 'Competitive programming rounds that help students prepare for placement tests.', points: ['Online or on-campus', 'Leaderboards', 'Certificates'] },
+  { title: 'Fresher Hackathons', desc: 'Beginner-friendly events that introduce first-year students to building and teamwork.', points: ['Guided starter kits', 'Team formation', 'Mentor support'] },
+  { title: 'Inter-College Events', desc: 'Bring teams from several colleges together for a larger innovation challenge.', points: ['Multi-college outreach', 'Sponsor coordination', 'Final showcase'] },
+  { title: 'Sponsor & Partner Tracks', desc: 'Companies can sponsor tracks, set challenges and meet student talent.', points: ['Branded challenges', 'Talent discovery', 'Developer outreach'] },
+];
+
+const steps = [
+  { title: 'Plan', desc: 'Agree on the theme, dates, size and format with your college.' },
+  { title: 'Promote', desc: 'We help with problem statements, posters and student registrations.' },
+  { title: 'Run', desc: 'Our team handles mentoring, judging and the event day.' },
+  { title: 'Showcase', desc: 'Winners present, everyone gets certificates and the best ideas get follow-up support.' },
+];
 
 export const metadata = buildMetadata({
-  title: 'Hackathons & Challenges | Prompt Techies',
-  description: 'Participate in national and global hackathons hosted by Prompt Techies. Build solutions, win prizes, and accelerate your tech career.',
-  path: '/hackathons',
-  noindex: true,
+  title: TITLE,
+  description: DESCRIPTION,
+  path: PATH,
+  keywords: ['hackathon for colleges', 'college hackathon organiser India', 'AI hackathon for students', 'hackathon in Hyderabad', 'coding contest for engineering students', 'Prompt Techies hackathon'],
 });
 
 export default function HackathonsPage() {
-  const webpageSchema = generateWebPageSchema(
-    "Hackathons & Challenges | Prompt Techies",
-    "Participate in national and global hackathons hosted by Prompt Techies. Build solutions, win prizes, and accelerate your tech career.",
-    "/hackathons"
-  );
-  
-  const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: "Home", item: "" },
-    { name: "Hackathons", item: "/hackathons" }
-  ]);
-
   return (
-    <main id="main" className="flex min-h-screen flex-col w-full bg-[#0a0a0a] text-white">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webpageSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      <section className="relative pt-32 pb-24 px-6 flex flex-col items-center justify-center min-h-[60vh] text-center">
-        <h1 className="text-4xl lg:text-6xl font-bold mb-6">Tech <span className="text-[#004bff]">Hackathons</span></h1>
-        <p className="text-xl text-gray-400 max-w-2xl">Page content coming soon.</p>
-      </section>
-      <Footer />
-    </main>
+    <SeoLanding
+      crumb="Hackathons"
+      eyebrow="For colleges, students & sponsors"
+      h1={<>Hackathons &amp; Coding Challenges for <span className="text-[#004bff]">Colleges</span></>}
+      intro={[
+        'Prompt Techies plans and runs hackathons and coding challenges for colleges across India. We handle problem statements, mentors, judging and the event day, so your institution gets a well-run innovation event without the workload.',
+        'Students get to build real prototypes, work in teams, pitch to mentors and add a strong project to their placement profile.',
+      ]}
+      cta={{ label: 'Host a hackathon at your college', href: '/contact' }}
+      cardsHeading="Hackathon formats"
+      cards={cards}
+      stepsHeading="From idea to event day"
+      steps={steps}
+      audienceHeading="Who takes part"
+      audience={['Engineering and degree colleges', 'TPOs and student clubs', 'First-year to final-year students', 'Companies and sponsors', 'Mentors and judges']}
+      faqs={hackathonsFaqs}
+      related={[
+        { title: 'AI Workshops for Colleges', desc: 'Hands-on training before the hackathon.', href: '/workshops' },
+        { title: 'Events', desc: 'Past hackathons and bootcamps.', href: '/events' },
+        { title: 'Contact Us', desc: 'Plan your event with our team.', href: '/contact' },
+      ]}
+      schemas={[
+        generateWebPageSchema(TITLE, DESCRIPTION, PATH),
+        generateBreadcrumbSchema([{ name: 'Home', item: '' }, { name: 'Hackathons', item: PATH }]),
+        generateServiceSchema('Hackathon Organisation for Colleges', DESCRIPTION, PATH, 'Hackathon and event organisation', cards.map((c) => ({ name: c.title, description: c.desc })), 'Colleges, students and sponsors'),
+      ]}
+    />
   );
 }

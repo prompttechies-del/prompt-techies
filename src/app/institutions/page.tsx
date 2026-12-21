@@ -10,15 +10,15 @@ import InstitutionalVideo from "@/components/InstitutionalVideo";
 import {generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
 
 export const metadata = buildMetadata({
-  title: 'Universities / Institutions | Prompt Techies Academic Partnerships',
-  description: 'Empower your educational institution with Prompt Techies. Integrate career events, manage student participation, and access exclusive industry resources.',
+  title: 'College Partnerships for TPOs & Universities | Prompt Techies',
+  description: 'Prompt Techies partners with colleges, TPOs and universities across India to run AI workshops, hackathons, bootcamps and placement-readiness programs on campus.',
   path: '/institutions',
 });
 
 export default function InstitutionsPage() {
   const webpageSchema = generateWebPageSchema(
-    "Universities / Institutions | Prompt Techies Academic Partnerships",
-    "Empower your educational institution with Prompt Techies. Integrate career events, manage student participation, and access exclusive industry resources.",
+    "College Partnerships for TPOs & Universities | Prompt Techies",
+    "Prompt Techies partners with colleges, TPOs and universities across India to run AI workshops, hackathons, bootcamps and placement-readiness programs on campus.",
     "/institutions"
   );
   

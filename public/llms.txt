@@ -1,6 +1,6 @@
 # Prompt Techies (PROMPTTECHIES PRIVATE LIMITED)
 
-> Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, an MSME-registered technology and student-innovation company headquartered in Hyderabad, Telangana, India. It runs AI workshops, hackathons, bootcamps, mentorship, campus innovation programs and startup building.
+> Prompt Techies is operated by PROMPTTECHIES PRIVATE LIMITED, an MSME-registered technology and student-innovation company headquartered in Hyderabad, Telangana, India. It builds websites and web/mobile apps, runs SEO and digital marketing for businesses, builds AI chatbots and automation, and delivers AI workshops, hackathons, bootcamps and placement-readiness programs for colleges across India.
 
 - Legal name: PROMPTTECHIES PRIVATE LIMITED
 - Brand: Prompt Techies
@@ -10,8 +10,29 @@
 - Phone: +91 8008087702
 - Founder & CEO: Saahil Zameer Shaik
 
+## What Prompt Techies offers
+
+### For businesses and startups
+- Website design and development (Next.js, React, WordPress; mobile-first)
+- Web and mobile app development (MVPs, portals, dashboards, Android/iOS)
+- SEO: technical, on-page and local SEO, Google Business Profile, AI-search visibility
+- Digital marketing: social media, content, Google and Meta ads
+- AI chatbots and workflow automation
+- Branding and UI/UX design
+
+### For colleges, TPOs and students
+- AI, Generative AI, ML and full-stack web development workshops (1 to 5 days, on campus or online)
+- Placement-readiness workshops with Training & Placement Cells
+- End-to-end campus hackathons and coding contests
+- Faculty development programs and startup bootcamps
+
+Service area: Hyderabad, Telangana and all of India. Contact for a free consultation or a campus plan.
+
 ## Pages
 
+- [Services](https://prompttechies.in/services): websites, apps, SEO, digital marketing, AI chatbots
+- [AI Workshops for Colleges](https://prompttechies.in/workshops): training for TPOs, HODs and student clubs
+- [Hackathons](https://prompttechies.in/hackathons): campus hackathons and coding challenges
 - [About](https://prompttechies.in/about): mission, vision and team
 - [Innovation Programs](https://prompttechies.in/programs): learning, hackathons and the startup roadmap
 - [Campus Chapters](https://prompttechies.in/institutions): partnerships with universities and colleges

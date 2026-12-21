@@ -292,6 +292,9 @@ export default function Footer() {
           {/* Column 2 - Ecosystem Navigation */}
           <div className="flex flex-col gap-3 text-left">
             <h4 className="text-xs font-semibold uppercase tracking-[0.2em] bg-gradient-to-r from-[#00c8ff] to-[#004bff] bg-clip-text text-transparent mb-2 w-fit">Explore</h4>
+            <Link href="/services" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Website, App &amp; SEO Services</Link>
+            <Link href="/workshops" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">AI Workshops for Colleges</Link>
+            <Link href="/hackathons" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Hackathons</Link>
             <Link href="/case-studies" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Case Studies</Link>
             <Link href="/faq" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">FAQs</Link>
             <Link href="/contact" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Contact Us</Link>

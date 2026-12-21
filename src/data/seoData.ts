@@ -19,10 +19,10 @@ export const organizationSchema = {
     "addressCountry": "IN"
   },
   "areaServed": "IN",
-  "knowsAbout": ["Artificial Intelligence", "AI workshops", "Hackathons", "Software development", "Startup incubation", "Student innovation"],
+  "knowsAbout": ["Website development", "Web and mobile app development", "Search engine optimisation", "Digital marketing", "AI chatbots and automation", "Artificial Intelligence", "AI workshops for colleges", "Hackathons", "Placement training", "Startup incubation"],
   "logo": `${baseUrl}/logo.jpg`,
   "image": `${baseUrl}/og-image.jpg`,
-  "description": "Prompt Techies is an AI-first technology company focused on building intelligent software, AI-powered products, automation solutions, developer platforms, and innovation-driven digital experiences.",
+  "description": "Prompt Techies is a Hyderabad-based technology company that builds websites and apps, runs SEO and digital marketing for businesses, and delivers AI workshops and hackathons for colleges across India.",
   "foundingLocation": "India",
   "award": ["MSME Registered Company"],
   "sameAs": [
@@ -279,3 +279,36 @@ export const softwareApplicationSchema = {
   }
 };
 
+
+/** Service schema with a catalogue of offers, used on the landing pages. */
+export const generateServiceSchema = (
+  name: string,
+  description: string,
+  path: string,
+  serviceType: string,
+  offers: { name: string; description: string }[],
+  audience?: string,
+) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": `${baseUrl}${path}#service`,
+  "name": name,
+  "description": description,
+  "serviceType": serviceType,
+  "url": `${baseUrl}${path}`,
+  "provider": { "@id": `${baseUrl}/#organization` },
+  "areaServed": [
+    { "@type": "City", "name": "Hyderabad" },
+    { "@type": "State", "name": "Telangana" },
+    { "@type": "Country", "name": "India" }
+  ],
+  ...(audience ? { "audience": { "@type": "Audience", "audienceType": audience } } : {}),
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": name,
+    "itemListElement": offers.map((o) => ({
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": o.name, "description": o.description }
+    }))
+  }
+});

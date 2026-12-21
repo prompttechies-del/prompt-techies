@@ -2,21 +2,33 @@ import { MetadataRoute } from 'next';
 
 export const dynamic = 'force-static';
 
+const baseUrl = 'https://prompttechies.in';
+
+// Only indexable pages. /blog, /careers and /thank-you are noindex and stay out.
+const pages: [string, MetadataRoute.Sitemap[number]['changeFrequency'], number][] = [
+  ['', 'weekly', 1.0],
+  ['/services', 'monthly', 0.9],
+  ['/workshops', 'monthly', 0.9],
+  ['/hackathons', 'monthly', 0.9],
+  ['/institutions', 'monthly', 0.9],
+  ['/business', 'monthly', 0.8],
+  ['/programs', 'monthly', 0.8],
+  ['/events', 'weekly', 0.8],
+  ['/about', 'monthly', 0.7],
+  ['/case-studies', 'monthly', 0.7],
+  ['/contact', 'yearly', 0.7],
+  ['/faq', 'monthly', 0.6],
+  ['/pitch', 'monthly', 0.5],
+  ['/privacy-policy', 'yearly', 0.3],
+  ['/terms', 'yearly', 0.3],
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://prompttechies.in';
-  
-  return [
-    { url: baseUrl, lastModified: new Date(), changeFrequency: 'daily', priority: 1.0 },
-    { url: `${baseUrl}/about`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/programs`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/events`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.9 },
-    { url: `${baseUrl}/contact`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.8 },
-    { url: `${baseUrl}/privacy-policy`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.5 },
-    { url: `${baseUrl}/case-studies`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/faq`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${baseUrl}/terms`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
-    { url: `${baseUrl}/business`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/institutions`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/pitch`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 }
-  ];
+  const lastModified = new Date();
+  return pages.map(([path, changeFrequency, priority]) => ({
+    url: `${baseUrl}${path}`,
+    lastModified,
+    changeFrequency,
+    priority,
+  }));
 }
