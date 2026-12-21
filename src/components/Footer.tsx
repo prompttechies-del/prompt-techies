@@ -296,6 +296,7 @@ export default function Footer() {
             <Link href="/workshops" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">AI Workshops for Colleges</Link>
             <Link href="/hackathons" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Hackathons</Link>
             <Link href="/case-studies" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Case Studies</Link>
+            <a href="https://techieswallet.prompttechies.in/" title="Techies Wallet — India's First Gen Z KiddyBank" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Techies Wallet — Gen Z Money App</a>
             <Link href="/faq" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">FAQs</Link>
             <Link href="/contact" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Contact Us</Link>
             <Link href="/privacy-policy" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Privacy Policy</Link>
