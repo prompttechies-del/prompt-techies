@@ -8,6 +8,7 @@ import { useLenis } from 'lenis/react';
 import { SITE } from '@/lib/site';
 
 const navLinks = [
+  { name: 'Services', href: '/services' },
   { name: 'Our Story', href: '/about' },
   { name: 'Innovation Programs', href: '/programs' },
   { name: 'Campus Chapters', href: '/institutions' },
@@ -16,6 +17,8 @@ const navLinks = [
 ];
 
 const moreLinks = [
+  { name: 'College Workshops', href: '/workshops' },
+  { name: 'Hackathons', href: '/hackathons' },
   { name: 'Case Studies', href: '/case-studies' },
   { name: 'FAQs', href: '/faq' },
   { name: 'Contact', href: '/contact' },

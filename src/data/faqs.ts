@@ -90,3 +90,80 @@ export const businessFaqs: FaqItem[] = [
   },
   generalFaqs[7],
 ];
+
+export const servicesFaqs: FaqItem[] = [
+  {
+    q: 'What services does Prompt Techies offer?',
+    a: 'Prompt Techies offers website design and development, web and mobile app development, search engine optimisation (SEO), digital marketing, AI chatbots and automation, and branding and UI/UX design for businesses, startups and colleges.',
+  },
+  {
+    q: 'Where is Prompt Techies located, and do you work with clients outside Hyderabad?',
+    a: `Our office is in ${SITE.address.city}, ${SITE.address.region}. We work with clients across India, and most projects run fully online with regular video calls.`,
+  },
+  {
+    q: 'How much does a website or app cost?',
+    a: 'It depends on the number of pages, features and integrations. After a free consultation we send a fixed quote and timeline, so you know the cost before any work starts.',
+  },
+  {
+    q: 'How long does it take to build a website?',
+    a: 'A business website or landing page usually takes 1 to 3 weeks. Web apps, mobile apps and e-commerce stores take longer; we share a milestone plan in the proposal.',
+  },
+  {
+    q: 'Can you help my business show up on Google and in AI search tools like ChatGPT?',
+    a: 'Yes. Our SEO service covers technical SEO, page speed, keyword-focused content, structured data and Google Business Profile, which helps you rank on Google and makes your business easier for AI assistants such as ChatGPT, Gemini and Perplexity to find and cite.',
+  },
+  {
+    q: 'Do you provide support after launch?',
+    a: 'Yes. We offer maintenance, updates, hosting support, and ongoing SEO and marketing so your website keeps improving after launch.',
+  },
+  {
+    q: 'How do I start a project with Prompt Techies?',
+    a: `Send us a message through the Contact page, email ${SITE.email} or call ${SITE.phone}. We reply ${SITE.responseTime} to book a free consultation.`,
+  },
+];
+
+export const workshopsFaqs: FaqItem[] = [
+  {
+    q: 'Which colleges can book a Prompt Techies workshop?',
+    a: 'Any engineering, degree, polytechnic or management college in India can book a workshop. We regularly work with Training & Placement Officers, heads of department and student clubs.',
+  },
+  {
+    q: 'What topics do your college workshops cover?',
+    a: 'Generative AI and prompt engineering, AI and machine learning foundations, full-stack web development, placement readiness, ideation and startup building, and faculty development programs. Topics can be combined into a multi-day bootcamp.',
+  },
+  {
+    q: 'How long is a workshop, and is it online or on campus?',
+    a: 'Workshops run from a single day to a five-day bootcamp. We run them on campus, online or in a hybrid format, depending on what suits your college.',
+  },
+  {
+    q: 'Do students get certificates?',
+    a: 'Yes. Participants receive certificates of participation, and the college receives a short summary of the sessions and student projects.',
+  },
+  {
+    q: 'How does a TPO book a workshop?',
+    a: `Contact us through the Contact page, email ${SITE.email} or call ${SITE.phone} with the batch size, branches and preferred dates. We reply ${SITE.responseTime} with a plan.`,
+  },
+];
+
+export const hackathonsFaqs: FaqItem[] = [
+  {
+    q: 'Can Prompt Techies organise a hackathon at our college?',
+    a: 'Yes. We plan and run campus hackathons end to end, including the theme, problem statements, mentors, judging and the event day.',
+  },
+  {
+    q: 'Who can take part in a Prompt Techies hackathon?',
+    a: 'Students from any year and branch can take part. We also run beginner-friendly fresher hackathons for first-year students.',
+  },
+  {
+    q: 'How long does a hackathon last?',
+    a: 'Most campus hackathons run for 24 or 36 hours. Coding contests and shorter challenges can be completed in a few hours.',
+  },
+  {
+    q: 'Can companies sponsor a hackathon?',
+    a: 'Yes. Companies can sponsor tracks, set challenges and meet student talent. See the Enterprise AI Partnerships page or contact us.',
+  },
+  {
+    q: 'How do I find upcoming hackathons?',
+    a: 'Upcoming events are listed on the Events page and announced first on the Prompt Techies Instagram page.',
+  },
+];

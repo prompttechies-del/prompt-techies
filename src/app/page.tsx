@@ -15,16 +15,16 @@ import Footer from "@/components/Footer";
 import {localBusinessSchema, saahilSchema, generateWebPageSchema } from '@/data/seoData';
 
 export const metadata = buildMetadata({
-  title: 'Prompt Techies | AI Workshops, Hackathons & Software',
-  description: 'Prompt Techies (PROMPTTECHIES PRIVATE LIMITED), Hyderabad: AI workshops, hackathons, software development and internships for students and startups.',
+  title: 'Prompt Techies | Websites, Apps, SEO & AI Workshops, Hyderabad',
+  description: 'Hyderabad tech company building websites and apps, running SEO and digital marketing for businesses, and AI workshops and hackathons for colleges in India.',
   path: '',
-  keywords: ['Prompt Techies', 'PROMPTTECHIES PRIVATE LIMITED', 'AI Workshops', 'Hackathons', 'Software Development', 'Startup Incubation', 'Student Innovation', 'AI Education'],
+  keywords: ['Prompt Techies', 'PROMPTTECHIES PRIVATE LIMITED', 'website development Hyderabad', 'app development Hyderabad', 'SEO services Hyderabad', 'digital marketing Hyderabad', 'AI workshops for colleges', 'hackathons for colleges', 'TPO training partner'],
 });
 
 export default function Home() {
   const webpageSchema = generateWebPageSchema(
     "Prompt Techies Homepage",
-    "Prompt Techies empowers students, startups, and colleges through AI workshops, hackathons, product development, internships, and innovative technology solutions.",
+    "Prompt Techies builds websites and apps and runs SEO and digital marketing for businesses, plus AI workshops and hackathons for colleges and students across India.",
     ""
   );
 
