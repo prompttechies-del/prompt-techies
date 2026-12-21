@@ -2,7 +2,7 @@ export const baseUrl = 'https://prompttechies.in';
 
 export const organizationSchema = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": ["Organization", "EducationalOrganization"],
   "@id": `${baseUrl}/#organization`,
   "name": "Prompt Techies",
   "alternateName": ["PROMPTTECHIES PRIVATE LIMITED", "PromptTechies"],
@@ -19,10 +19,10 @@ export const organizationSchema = {
     "addressCountry": "IN"
   },
   "areaServed": "IN",
-  "knowsAbout": ["Website development", "Web and mobile app development", "Search engine optimisation", "Digital marketing", "AI chatbots and automation", "Artificial Intelligence", "AI workshops for colleges", "Hackathons", "Placement training", "Startup incubation"],
+  "knowsAbout": ["Artificial Intelligence", "Generative AI", "Machine learning", "Prompt engineering", "Full-stack web development", "AI workshops for colleges", "Hackathons", "Internships", "Placement training", "Startup incubation"],
   "logo": `${baseUrl}/logo.jpg`,
   "image": `${baseUrl}/og-image.jpg`,
-  "description": "Prompt Techies is a Hyderabad-based technology company that builds websites and apps, runs SEO and digital marketing for businesses, and delivers AI workshops and hackathons for colleges across India.",
+  "description": "Prompt Techies is a Hyderabad-based edtech startup that helps students learn AI and modern technology by building real projects, through hackathons, AI bootcamps, workshops, campus chapters and startup programs for students and colleges across India.",
   "foundingLocation": "India",
   "award": ["MSME Registered Company"],
   "sameAs": [
