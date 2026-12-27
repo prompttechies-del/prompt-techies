@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import AnswerBox from '@/components/AnswerBox';
 import Faq from '@/components/Faq';
 import RelatedLinks from '@/components/RelatedLinks';
 import Footer from '@/components/Footer';
@@ -13,6 +14,9 @@ export type SeoLandingProps = {
   crumb: string;
   eyebrow: string;
   h1: React.ReactNode;
+  /** Direct question and answer shown above the intro. */
+  question: string;
+  answer: string;
   intro: string[];
   cta: { label: string; href: string };
   cardsHeading: string;
@@ -53,6 +57,7 @@ export default function SeoLanding(p: SeoLandingProps) {
           >
             {p.cta.label}
           </Link>
+          <AnswerBox question={p.question} answer={p.answer} className="mt-10 !bg-[#0a0a0a]" />
         </div>
       </section>
 

@@ -3,6 +3,7 @@ import { buildMetadata } from '@/lib/seo';
 import Faq from '@/components/Faq';
 import RelatedLinks from '@/components/RelatedLinks';
 import { institutionsFaqs } from '@/data/faqs';
+import { AnswerSection } from '@/components/AnswerBox';
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import InstitutionalVideo from "@/components/InstitutionalVideo";
@@ -68,6 +69,11 @@ export default function InstitutionsPage() {
           </div>
         </div>
       </section>
+
+      <AnswerSection
+        question="What is a Prompt Techies campus chapter?"
+        answer="A campus chapter is a partnership between Prompt Techies and a college or university that builds an innovation culture on campus. It can include AI and emerging-technology programs, bootcamps, hackathons, coding challenges, internship pathways and startup bootcamps, with mentorship and project-based learning for students."
+      />
 
       {/* Features Section */}
       <section className="py-24 px-6 flex justify-center border-b border-white/5 bg-[#0a0a0a]">

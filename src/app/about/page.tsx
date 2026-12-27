@@ -6,6 +6,7 @@ import StoryHoverText from '@/components/StoryHoverText';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedLinks from '@/components/RelatedLinks';
 import TeamSection from '@/components/TeamSection';
+import { AnswerSection } from '@/components/AnswerBox';
 import Footer from "@/components/Footer";
 import {allPeopleSchemas, generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
 
@@ -68,6 +69,11 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <AnswerSection
+        question="What is Prompt Techies?"
+        answer="Prompt Techies is an edtech startup based in Hyderabad, India, operated by PROMPTTECHIES PRIVATE LIMITED, an MSME-registered company. It helps students learn AI and modern technology by building real projects through hackathons, bootcamps, workshops, campus chapters and startup programs. Its founder and CEO is Saahil Zameer Shaik."
+      />
 
       {/* Story Hover Section */}
       <section className="bg-[#0a0a0a] border-b border-white/5">

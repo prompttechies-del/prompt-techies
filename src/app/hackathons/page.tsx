@@ -37,6 +37,8 @@ export default function HackathonsPage() {
       crumb="Hackathons"
       eyebrow="For colleges, students & sponsors"
       h1={<>Hackathons &amp; Coding Challenges for <span className="text-[#004bff]">Colleges</span></>}
+      question="Who organises hackathons for colleges in Hyderabad?"
+      answer="Prompt Techies is a Hyderabad edtech startup that plans and runs hackathons for colleges in Hyderabad and across India. It handles the theme, problem statements, mentors, judging and the event day. Formats include campus hackathons, AI challenges, coding contests, beginner-friendly fresher hackathons and inter-college events."
       intro={[
         'Prompt Techies plans and runs hackathons and coding challenges for colleges across India. We handle problem statements, mentors, judging and the event day, so your institution gets a well-run innovation event without the workload.',
         'Students get to build real prototypes, work in teams, pitch to mentors and add a strong project to their placement profile.',

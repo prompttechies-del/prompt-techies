@@ -4,6 +4,7 @@ import { buildMetadata } from '@/lib/seo';
 import Faq from '@/components/Faq';
 import RelatedLinks from '@/components/RelatedLinks';
 import { businessFaqs } from '@/data/faqs';
+import { AnswerSection } from '@/components/AnswerBox';
 import Footer from "@/components/Footer";
 import Link from 'next/link';
 
@@ -67,6 +68,11 @@ export default function BusinessPage() {
           </div>
         </div>
       </section>
+
+      <AnswerSection
+        question="How can companies partner with Prompt Techies?"
+        answer="Companies can partner with Prompt Techies by sponsoring AI hackathons, running product workshops and bootcamps, supporting developer and API adoption programs, reaching students through university outreach, or hiring and offering internships. These programs connect companies with student developers, startups and educators in India."
+      />
 
       {/* Main Partnership Blocks */}
       <section className="py-24 px-6 flex justify-center bg-[#0a0a0a] overflow-hidden">
