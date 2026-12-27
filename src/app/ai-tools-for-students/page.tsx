@@ -2,7 +2,7 @@ import GuidePage from "@/components/GuidePage";
 import { buildMetadata } from '@/lib/seo';
 
 const PATH = '/ai-tools-for-students';
-const TITLE = '20 Best AI Tools for Students in 2027 (Study, Coding & Projects) | Prompt Techies';
+const TITLE = '20 Best AI Tools for Students in 2027 | Prompt Techies';
 const DESC = 'The best AI tools for students: study and research assistants, coding tools, writing helpers, presentation makers and productivity apps, plus how to use AI without breaking college rules.';
 
 export const metadata = buildMetadata({
@@ -16,6 +16,8 @@ export default function Page() {
       path={PATH} title={TITLE} description={DESC}
       eyebrow="Updated for 2027 · Many have free tiers"
       h1="Best AI Tools for" h1Accent="Students"
+      question="What are the best AI tools for students?"
+      answer="The best AI tools for students depend on the task. Claude, ChatGPT and Gemini explain concepts and help you practise. NotebookLM answers questions from your own notes, and Perplexity finds cited sources. GitHub Copilot, Claude Code and Cursor help with coding, while Canva and Gamma speed up presentations."
       intro="AI tools can help you learn faster, code better and finish projects on time, if you use them well. Here are the most useful AI tools for college students, grouped by what you need them for."
       sections={[
         { id: 'assistants', title: 'AI Assistants for Study & Research', items: [

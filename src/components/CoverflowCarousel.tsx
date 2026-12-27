@@ -17,32 +17,38 @@ const CAROUSEL_ITEMS: CarouselItem[] = [
   {
     id: 1,
     title: 'HIRING PARTNER FOR THE HACKATHON',
-    video: '/dance.mp4'
+    video: '/carousel/dance.mp4',
+    image: '/carousel/dance.webp'
   },
   {
     id: 2,
     title: 'CORPORATE MEETUP',
-    video: '/corp.mp4'
+    video: '/carousel/corp.mp4',
+    image: '/carousel/corp.webp'
   },
   {
     id: 3,
     title: 'MEET TEAM PROMPT TECHIES',
-    video: '/hackathon_video_only.mp4'
+    video: '/carousel/hackathon_video_only.mp4',
+    image: '/carousel/hackathon_video_only.webp'
   },
   {
     id: 4,
     title: 'BOOTCAMP',
-    video: '/product.mp4'
+    video: '/carousel/product.mp4',
+    image: '/carousel/product.webp'
   },
   {
     id: 5,
     title: 'WORKSHOPS',
-    video: '/events.mp4'
+    video: '/carousel/events.mp4',
+    image: '/carousel/events.webp'
   },
   {
     id: 6,
     title: 'PRODUCT ACTIVATION',
-    video: '/activation.mp4'
+    video: '/carousel/activation.mp4',
+    image: '/carousel/activation.webp'
   }
 ];
 
@@ -165,6 +171,8 @@ export default function CoverflowCarousel() {
                   {item.video ? (
                     <LazyVideo
                       src={item.video}
+                      poster={item.image}
+                      active={absDiff === 0}
                       autoPlay
                       loop
                       muted

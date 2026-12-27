@@ -2,7 +2,7 @@ import GuidePage from "@/components/GuidePage";
 import { buildMetadata } from '@/lib/seo';
 
 const PATH = '/hackathons-in-hyderabad';
-const TITLE = 'Hackathons in Hyderabad 2027: Where to Find & Join Tech Events | Prompt Techies';
+const TITLE = 'Hackathons in Hyderabad 2027: Where to Find Them';
 const DESC = 'How to find hackathons in Hyderabad for students and developers: platforms, tech hubs, college events and AI hackathons. Tips to get selected and win.';
 
 export const metadata = buildMetadata({
@@ -16,6 +16,8 @@ export default function Page() {
       path={PATH} title={TITLE} description={DESC}
       eyebrow="Hyderabad · Telangana · Updated for 2027"
       h1="Hackathons in" h1Accent="Hyderabad"
+      question="How do I find hackathons in Hyderabad?"
+      answer="To find hackathons in Hyderabad, check listing platforms such as Devfolio, Unstop and HackerEarth, follow startup hubs like T-Hub, and watch engineering college tech fests and student clubs on Instagram and LinkedIn. National events such as Smart India Hackathon also run college-level rounds that Hyderabad students can enter."
       intro="Hyderabad is one of India's biggest tech cities, with startup hubs, global tech offices and hundreds of engineering colleges. Here's where students and developers can find hackathons and tech events in the city, and how to stand out when you join."
       sections={[
         { id: 'where', title: 'Where to Find Hackathons in Hyderabad', items: [

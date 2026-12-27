@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Footer from "@/components/Footer";
-import { generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
+import GuideHeader, { GUIDE_PUBLISHED, GUIDE_UPDATED } from '@/components/GuideHeader';
+import { generateWebPageSchema, generateBreadcrumbSchema, generateGuideSchema } from '@/data/seoData';
 
 export type GuideItem = { name: string; desc: string; meta?: string; tag?: string };
 export type GuideSection = { id: string; title: string; intro?: string; items?: GuideItem[]; steps?: string[] };
@@ -14,6 +15,11 @@ type Props = {
   h1: string;
   h1Accent: string;
   intro: string;
+  /** Direct question and 40-60 word answer shown first on the page. */
+  question: string;
+  answer: string;
+  published?: string;
+  updated?: string;
   sections: GuideSection[];
   faqs: GuideFaq[];
   cta: { title: string; text: string };
@@ -24,6 +30,7 @@ type Props = {
 export default function GuidePage(p: Props) {
   const schemas = [
     generateWebPageSchema(p.title, p.description, p.path),
+    generateGuideSchema(`${p.h1} ${p.h1Accent}`, p.description, p.path, p.published ?? GUIDE_PUBLISHED, p.updated ?? GUIDE_UPDATED),
     generateBreadcrumbSchema([{ name: 'Home', item: '' }, { name: `${p.h1} ${p.h1Accent}`, item: p.path }]),
     {
       '@context': 'https://schema.org',
@@ -38,16 +45,16 @@ export default function GuidePage(p: Props) {
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
       ))}
 
-      <section className="pt-32 pb-12 px-6 max-w-5xl mx-auto w-full">
-        <p className="text-sm text-[#004bff] font-semibold mb-4">{p.eyebrow}</p>
-        <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">{p.h1} <span className="text-[#004bff]">{p.h1Accent}</span></h1>
-        <p className="text-lg text-gray-400 max-w-3xl">{p.intro}</p>
-        <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-2">
-          {p.sections.map(s => (
-            <a key={s.id} href={`#${s.id}`} className="px-4 py-2 rounded-full border border-white/10 text-sm text-gray-300 hover:border-[#004bff] hover:text-white">{s.title}</a>
-          ))}
-        </nav>
-      </section>
+      <GuideHeader
+        crumb={`${p.h1} ${p.h1Accent}`}
+        eyebrow={p.eyebrow}
+        h1={<>{p.h1} <span className="text-[#004bff]">{p.h1Accent}</span></>}
+        question={p.question}
+        answer={p.answer}
+        intro={p.intro}
+        toc={p.sections.map(s => ({ id: s.id, label: s.title }))}
+        updated={p.updated}
+      />
 
       {p.sections.map(s => (
         <section key={s.id} id={s.id} className="px-6 py-10 max-w-5xl mx-auto w-full scroll-mt-24">

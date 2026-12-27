@@ -26,6 +26,7 @@ export const organizationSchema = {
   "foundingLocation": "India",
   "award": ["MSME Registered Company"],
   "sameAs": [
+    "https://www.instagram.com/prompt_techies",
     "https://www.linkedin.com/company/prompt-techies/",
     "https://twitter.com/prompttechies",
     "https://github.com/prompttechies-del"
@@ -102,10 +103,7 @@ export const saahilSchema = {
   "@type": "Person",
   "name": "Saahil Zameer Shaik",
   "jobTitle": "Founder & Chief Executive Officer (CEO)",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Prompt Techies"
-  },
+  "worksFor": { "@id": `${baseUrl}/#organization` },
   "url": `${baseUrl}/about#saahil-zameer`,
   "image": `${baseUrl}/saahil.jpg`,
   "description": "Saahil founded Prompt Techies with the vision of building cutting-edge AI products and developer tools. He leads the company's long-term strategy, product vision, enterprise partnerships, and corporate growth."
@@ -116,10 +114,7 @@ export const suhanaSchema = {
   "@type": "Person",
   "name": "Mohammad Suhana",
   "jobTitle": "Co-Founder",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Prompt Techies"
-  },
+  "worksFor": { "@id": `${baseUrl}/#organization` },
   "url": `${baseUrl}/about#mohammad-suhana`,
   "image": `${baseUrl}/suhana.jpg`,
   "description": "Mohammad Suhana works closely with the CEO to shape the company's strategic direction and expand its global market presence."
@@ -130,10 +125,7 @@ export const amarnadhSchema = {
   "@type": "Person",
   "name": "Amarnadh Reddy Nanubala",
   "jobTitle": "Chief Technology Officer (CTO)",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Prompt Techies"
-  },
+  "worksFor": { "@id": `${baseUrl}/#organization` },
   "url": `${baseUrl}/about#amarnadh-reddy`,
   "image": `${baseUrl}/amarnadh.jpg`,
   "description": "Amarnadh leads the technology vision of Prompt Techies, overseeing product architecture, cloud engineering, and AI initiatives."
@@ -144,10 +136,7 @@ export const meghanaSchema = {
   "@type": "Person",
   "name": "Meghana Thipanni",
   "jobTitle": "Chief Operating Officer (COO)",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Prompt Techies"
-  },
+  "worksFor": { "@id": `${baseUrl}/#organization` },
   "url": `${baseUrl}/about#meghana-thipanni`,
   "image": `${baseUrl}/meghana.jpg`,
   "description": "Meghana manages the day-to-day operations of Prompt Techies, ensuring seamless execution across software products, client services, and enterprise partnerships."
@@ -158,10 +147,7 @@ export const prabhasSchema = {
   "@type": "Person",
   "name": "Prabhas Banavath",
   "jobTitle": "Chief Marketing Officer (CMO)",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Prompt Techies"
-  },
+  "worksFor": { "@id": `${baseUrl}/#organization` },
   "url": `${baseUrl}/about#prabhas-banavath`,
   "image": `${baseUrl}/prabhas.jpg`,
   "description": "Prabhas drives the global marketing and brand strategy of Prompt Techies, leading product growth and digital campaigns."
@@ -172,10 +158,7 @@ export const ananyaSchema = {
   "@type": "Person",
   "name": "Nomula Ananya Reddy",
   "jobTitle": "Chief Brand & Business Officer (CBBO)",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Prompt Techies"
-  },
+  "worksFor": { "@id": `${baseUrl}/#organization` },
   "url": `${baseUrl}/about#ananya-reddy`,
   "image": `${baseUrl}/ananya.jpg`,
   "description": "Ananya leads Prompt Techies' brand identity and business development initiatives, securing key enterprise and partner relationships."
@@ -207,10 +190,24 @@ export const generateWebPageSchema = (name: string, description: string, url: st
   "name": name,
   "description": description,
   "url": `${baseUrl}${url}`,
-  "publisher": {
-    "@type": "Organization",
-    "name": "Prompt Techies"
-  }
+  "inLanguage": "en-IN",
+  "isPartOf": { "@id": `${baseUrl}/#website` },
+  "publisher": { "@id": `${baseUrl}/#organization` }
+});
+
+/** Article schema for guides, written and published by the organisation itself. */
+export const generateGuideSchema = (headline: string, description: string, path: string, datePublished: string, dateModified: string) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": headline,
+  "description": description,
+  "image": [`${baseUrl}/og-image.jpg`],
+  "datePublished": datePublished,
+  "dateModified": dateModified,
+  "inLanguage": "en-IN",
+  "author": { "@type": "Organization", "@id": `${baseUrl}/#organization`, "name": "Prompt Techies", "url": baseUrl },
+  "publisher": { "@id": `${baseUrl}/#organization` },
+  "mainEntityOfPage": `${baseUrl}${path}`
 });
 
 export const generateEventSchema = (name: string, description: string, startDate: string, endDate: string, locationName: string, url: string, image: string) => ({
