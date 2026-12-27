@@ -10,16 +10,16 @@ import VentureBuildingSection from "@/components/VentureBuildingSection";
 import {generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
 
 export const metadata = buildMetadata({
-  title: 'AI Learning, Hackathons & Startup Incubation | Prompt Techies Programs',
-  description: 'Accelerate your career with Prompt Techies. Explore our AI learning platform, global hackathons, software development internships, and startup incubation programs.',
+  title: 'AI Programs, Internships & Hackathons for Students | Prompt Techies',
+  description: 'Hands-on AI learning, internships, hackathons and startup support for students in India. Build real projects and grow your portfolio with Prompt Techies.',
   path: '/programs',
   keywords: ['Startup Incubation', 'Hackathons', 'AI Learning Platform', 'Software Development Internships', 'Resume Builder', 'Prompt Techies'],
 });
 
 export default function ProgramsPage() {
   const webpageSchema = generateWebPageSchema(
-    "AI Learning, Hackathons & Startup Incubation | Prompt Techies Programs",
-    "Accelerate your career with Prompt Techies. Explore our AI learning platform, global hackathons, software development internships, and startup incubation programs.",
+    "AI Programs, Internships & Hackathons for Students | Prompt Techies",
+    "Hands-on AI learning, internships, hackathons and startup support for students in India. Build real projects and grow your portfolio with Prompt Techies.",
     "/programs"
   );
   

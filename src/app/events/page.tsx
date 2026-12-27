@@ -11,8 +11,8 @@ import EventsVideo from '@/components/EventsVideo';
 import { baseUrl, generateEventSchema, generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
 
 export const metadata = buildMetadata({
-  title: 'Events & Summits | Prompt Techies Bootcamps',
-  description: 'Stay updated on upcoming Prompt Techies events, technical bootcamps, and national leadership summits. Join our flagship Summer Bootcamp 2026.',
+  title: 'AI Bootcamps, Hackathons & Student Tech Events | Prompt Techies',
+  description: 'Explore Prompt Techies hackathons, AI bootcamps and innovation summits for students and colleges in Hyderabad and across India, and see how to take part.',
   path: '/events',
 });
 

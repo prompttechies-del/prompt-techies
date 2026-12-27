@@ -295,6 +295,11 @@ export default function Footer() {
             <Link href="/services" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">What We Offer</Link>
             <Link href="/workshops" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">AI Workshops for Colleges</Link>
             <Link href="/hackathons" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Hackathons</Link>
+            <Link href="/hackathon-ideas" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Hackathon Ideas</Link>
+            <Link href="/final-year-ai-project-ideas" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">AI Project Ideas</Link>
+            <Link href="/ai-tools-for-students" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">AI Tools for Students</Link>
+            <Link href="/how-to-organize-a-hackathon" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Organise a Hackathon</Link>
+            <Link href="/hackathons-in-hyderabad" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Hackathons in Hyderabad</Link>
             <Link href="/case-studies" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Case Studies</Link>
             <a href="https://techieswallet.prompttechies.in/" title="Techies Wallet — India's First Gen Z KiddyBank" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">Techies Wallet — Gen Z Money App</a>
             <Link href="/faq" className="inline-flex min-h-11 items-center text-white/70 hover:text-white transition-colors duration-200 text-sm w-fit">FAQs</Link>
