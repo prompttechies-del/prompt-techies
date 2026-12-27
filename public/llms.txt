@@ -43,3 +43,11 @@ Based in Hyderabad, Telangana; works with colleges across India.
 - [Case Studies](https://prompttechies.in/case-studies)
 - [FAQs](https://prompttechies.in/faq)
 - [Contact](https://prompttechies.in/contact)
+
+## Guides
+
+- [Hackathon Ideas](https://prompttechies.in/hackathon-ideas): 50+ student project ideas across 9 tracks, with difficulty and tech stack
+- [Final Year AI Project Ideas](https://prompttechies.in/final-year-ai-project-ideas): AI and ML projects with suggested stacks and data sources
+- [How to Organise a College Hackathon](https://prompttechies.in/how-to-organize-a-hackathon): 8-week timeline, team roles, judging criteria, checklist, sponsors
+- [Hackathons in Hyderabad](https://prompttechies.in/hackathons-in-hyderabad): where students can find hackathons in the city
+- [AI Tools for Students](https://prompttechies.in/ai-tools-for-students): 20 tools for study, coding, writing and presentations, plus responsible use

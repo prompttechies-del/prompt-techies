@@ -53,6 +53,9 @@ export default function HackathonsPage() {
         { title: 'AI Workshops for Colleges', desc: 'Hands-on training before the hackathon.', href: '/workshops' },
         { title: 'Events', desc: 'Past hackathons and bootcamps.', href: '/events' },
         { title: 'Contact Us', desc: 'Plan your event with our team.', href: '/contact' },
+        { title: 'How to Organise a Hackathon', desc: 'Timeline, roles, judging and a checklist.', href: '/how-to-organize-a-hackathon' },
+        { title: 'Hackathon Ideas', desc: '50+ project ideas with tech stacks.', href: '/hackathon-ideas' },
+        { title: 'Hackathons in Hyderabad', desc: 'Where students can find events.', href: '/hackathons-in-hyderabad' },
       ]}
       schemas={[
         generateWebPageSchema(TITLE, DESCRIPTION, PATH),

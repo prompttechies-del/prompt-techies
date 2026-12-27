@@ -2,7 +2,7 @@ import GuidePage from "@/components/GuidePage";
 import { buildMetadata } from '@/lib/seo';
 
 const PATH = '/final-year-ai-project-ideas';
-const TITLE = '20+ Final Year AI & ML Project Ideas for Engineering Students (2027) | Prompt Techies';
+const TITLE = '20+ Final Year AI & ML Project Ideas (2027) | Prompt Techies';
 const DESC = 'Final year AI and machine learning project ideas for B.Tech, CSE and IT students, with datasets, tech stacks and difficulty levels. Generative AI, computer vision, NLP and more.';
 
 export const metadata = buildMetadata({
@@ -16,6 +16,8 @@ export default function Page() {
       path={PATH} title={TITLE} description={DESC}
       eyebrow="Updated for 2027 · For B.Tech, CSE, IT & AIML students"
       h1="Final Year AI Project" h1Accent="Ideas"
+      question="What is a good AI project for final year?"
+      answer="A good final year AI project solves one specific problem, uses data you can actually get, and runs as a working demo. Strong choices include a RAG chatbot for your college, crop disease detection, a resume screening system and a student placement predictor. Pick one that fits your team’s skills and a 4–6 month timeline."
       intro="A strong final year project gets you through viva and into interviews. These AI and machine learning project ideas are scoped for a 4–6 month major project, with a suggested stack and where to find data, so you can pick one and start this week."
       sections={[
         { id: 'genai', title: 'Generative AI Projects', items: [

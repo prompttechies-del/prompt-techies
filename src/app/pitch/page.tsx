@@ -84,14 +84,14 @@ export default function PitchPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Same background as the site footer, fixed behind every slide */}
-      <div aria-hidden="true" className="fixed inset-0 z-0 pointer-events-none bg-black bg-cover bg-center" style={{ backgroundImage: "url('/featured_bg.png')" }}>
+      <div aria-hidden="true" className="fixed inset-0 z-0 pointer-events-none bg-black bg-cover bg-center" style={{ backgroundImage: "url('/featured_bg.webp')" }}>
         <video
           autoPlay
           loop
           muted
           playsInline
           preload="auto"
-          poster="/featured_bg.png"
+          poster="/featured_bg.webp"
           src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_115001_bcdaa3b4-03de-47e7-ad63-ae3e392c32d4.mp4"
           className="absolute inset-0 w-full h-full object-cover motion-reduce:hidden"
         />

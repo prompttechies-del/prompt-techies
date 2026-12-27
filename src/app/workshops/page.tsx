@@ -54,6 +54,9 @@ export default function WorkshopsPage() {
         { title: 'Hackathons for Colleges', desc: 'Run an innovation hackathon on campus.', href: '/hackathons' },
         { title: 'Campus Chapters', desc: 'Long-term institutional partnerships.', href: '/institutions' },
         { title: 'Events', desc: 'See our recent workshops and bootcamps.', href: '/events' },
+        { title: 'AI Tools for Students', desc: '20 useful tools, grouped by task.', href: '/ai-tools-for-students' },
+        { title: 'Final Year AI Project Ideas', desc: 'Projects with stacks and data sources.', href: '/final-year-ai-project-ideas' },
+        { title: 'How to Organise a Hackathon', desc: 'A planning guide for colleges.', href: '/how-to-organize-a-hackathon' },
       ]}
       schemas={[
         generateWebPageSchema(TITLE, DESCRIPTION, PATH),

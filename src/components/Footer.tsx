@@ -208,7 +208,7 @@ export default function Footer() {
         autoPlay
         playsInline
         preload="none"
-        poster="/featured_bg.png"
+        poster="/featured_bg.webp"
         onTimeUpdate={handleTimeUpdate}
         onEnded={handleEnded}
         src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_115001_bcdaa3b4-03de-47e7-ad63-ae3e392c32d4.mp4"

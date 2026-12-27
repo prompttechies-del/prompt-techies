@@ -2,7 +2,7 @@ import GuidePage from "@/components/GuidePage";
 import { buildMetadata } from '@/lib/seo';
 
 const PATH = '/how-to-organize-a-hackathon';
-const TITLE = 'How to Organise a Hackathon in College: Step-by-Step Guide & Checklist | Prompt Techies';
+const TITLE = 'How to Organise a College Hackathon: Guide & Checklist';
 const DESC = 'A complete guide to organising a college hackathon: timeline, budget, sponsors, problem statements, judging criteria and a day-of checklist.';
 
 export const metadata = buildMetadata({
@@ -16,6 +16,8 @@ export default function Page() {
       path={PATH} title={TITLE} description={DESC}
       eyebrow="Guide for colleges, clubs & student chapters"
       h1="How to Organise a" h1Accent="Hackathon"
+      question="How do you organise a hackathon in college?"
+      answer="To organise a college hackathon, start about 8 weeks early. Get approval and a budget, fix the date and theme, write clear problem statements, book a venue with reliable Wi-Fi and power, then open registrations 4 weeks before. Confirm mentors and judges 2 weeks before, and run the event over 24 to 36 hours."
       intro="Running a hackathon at your college is one of the best ways to build a tech culture on campus. This guide walks you through every step, from 8 weeks before the event to the final award, with a checklist you can copy."
       sections={[
         { id: 'timeline', title: 'Hackathon Planning Timeline', items: [

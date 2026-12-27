@@ -1,9 +1,10 @@
 import Link from "next/link";
 import Footer from "@/components/Footer";
 import { buildMetadata } from '@/lib/seo';
-import { generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
+import GuideHeader, { GUIDE_PUBLISHED, GUIDE_UPDATED } from '@/components/GuideHeader';
+import { generateWebPageSchema, generateBreadcrumbSchema, generateGuideSchema } from '@/data/seoData';
 
-const TITLE = '50+ Best Hackathon Ideas for Students (2027) – AI, Web, IoT & More | Prompt Techies';
+const TITLE = '50+ Hackathon Ideas for Students (2027) | Prompt Techies';
 const DESC = '50+ winning hackathon project ideas for beginners and pros: AI, generative AI, web, healthcare, fintech, IoT, sustainability and education, with tech stacks and tips to win.';
 
 export const metadata = buildMetadata({
@@ -144,25 +145,19 @@ export default function HackathonIdeasPage() {
 
   return (
     <main id="main" className="flex min-h-screen flex-col w-full bg-[#0a0a0a] text-white">
-      {[webpageSchema, breadcrumbSchema, faqSchema, listSchema].map((s, i) => (
+      {[webpageSchema, generateGuideSchema(`${TOTAL} Best Hackathon Ideas for Students`, DESC, '/hackathon-ideas', GUIDE_PUBLISHED, GUIDE_UPDATED), breadcrumbSchema, faqSchema, listSchema].map((s, i) => (
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
       ))}
 
-      <section className="pt-32 pb-12 px-6 max-w-5xl mx-auto w-full">
-        <p className="text-sm text-[#004bff] font-semibold mb-4">Updated for 2027 · {TOTAL} ideas · 9 tracks</p>
-        <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">{TOTAL} Best <span className="text-[#004bff]">Hackathon Ideas</span> for Students</h1>
-        <p className="text-lg text-gray-400 max-w-3xl">
-          Stuck on what to build? These hackathon project ideas cover AI, healthcare, education, fintech, sustainability, IoT, web, cybersecurity and agritech.
-          Each one lists a difficulty level and a suggested tech stack so your team can start building in the first hour.
-        </p>
-        <nav aria-label="Idea tracks" className="mt-8 flex flex-wrap gap-2">
-          {TRACKS.map(t => (
-            <a key={t.id} href={`#${t.id}`} className="px-4 py-2 rounded-full border border-white/10 text-sm text-gray-300 hover:border-[#004bff] hover:text-white">
-              {t.title.replace(' Hackathon Ideas', '')}
-            </a>
-          ))}
-        </nav>
-      </section>
+      <GuideHeader
+        crumb="Hackathon Ideas"
+        eyebrow={`${TOTAL} ideas · ${TRACKS.length} tracks`}
+        h1={<>{TOTAL} Best <span className="text-[#004bff]">Hackathon Ideas</span> for Students</>}
+        question="What are good hackathon ideas for students?"
+        answer="Good hackathon ideas solve one clear problem and can be demoed within 24 to 36 hours. For beginners, try a blood donor finder, a campus lost-and-found app or a student expense splitter. For AI hackathons, try a regional-language government scheme bot, a prescription reader or an AI interview coach."
+        intro="Browse ideas across AI, healthcare, education, fintech, sustainability, IoT, web, cybersecurity and agritech. Each one lists a difficulty level and a suggested tech stack so your team can start building in the first hour."
+        toc={TRACKS.map(t => ({ id: t.id, label: t.title.replace(' Hackathon Ideas', '') }))}
+      />
 
       {TRACKS.map(track => (
         <section key={track.id} id={track.id} className="px-6 py-12 max-w-5xl mx-auto w-full scroll-mt-24">
