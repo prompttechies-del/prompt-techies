@@ -3,6 +3,7 @@ import { buildMetadata } from '@/lib/seo';
 import Faq from '@/components/Faq';
 import RelatedLinks from '@/components/RelatedLinks';
 import { eventsFaqs } from '@/data/faqs';
+import { AnswerSection } from '@/components/AnswerBox';
 import Footer from "@/components/Footer";
 import Link from 'next/link';
 import Image from 'next/image';
@@ -73,6 +74,11 @@ export default function EventsPage() {
         </div>
       </section>
 
+      <AnswerSection
+        question="What events does Prompt Techies run?"
+        answer="Prompt Techies runs innovation summits, technical hackathons, AI and technology bootcamps, workshops and career-readiness programs for students. Colleges can ask the team to host an event on campus. New events are announced first on the Prompt Techies Instagram page."
+      />
+
       {/* Flagship Event Card */}
       <section className="py-24 px-6 flex justify-center bg-[#0a0a0a]">
         <div className="w-full max-w-[1200px]">
@@ -80,7 +86,7 @@ export default function EventsPage() {
             {/* Background Banner with Overlay */}
             <div className="absolute inset-0 z-0">
               <Image
-                src="/prompt_techies_poster.png"
+                src="/prompt_techies_poster.webp"
                 alt="Summer Bootcamp Banner"
                 fill
                 className="object-cover opacity-20 group-hover:scale-105 transition-transform duration-[3s]"

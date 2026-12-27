@@ -43,7 +43,6 @@ export default function BackgroundMusic() {
 
   useEffect(() => {
     // Load persisted state if exists
-    const savedPlayState = localStorage.getItem('bg-music-playing');
     const savedMuteState = localStorage.getItem('bg-music-muted');
     const savedVolumeState = localStorage.getItem('bg-music-volume');
     
@@ -62,56 +61,14 @@ export default function BackgroundMusic() {
       }
     }
 
-    // Modern browser autoplay handling
-    // Try to autoplay on first user click anywhere on the page
-    const handleFirstInteraction = () => {
-      if (audioRef.current && !isPlaying && localStorage.getItem('bg-music-manually-paused') !== 'true') {
-        audioRef.current.play()
-          .then(() => {
-            setIsPlaying(true);
-            localStorage.setItem('bg-music-playing', 'true');
-            setShowTooltip(false);
-          })
-          .catch((err) => {
-            console.log('Autoplay blocked or interrupted:', err);
-          });
-      }
-      // Remove listener after first interaction
-      window.removeEventListener('click', handleFirstInteraction);
-      window.removeEventListener('touchstart', handleFirstInteraction);
-    };
-
-    // Only set up interaction listener if not manually paused before
-    if (savedPlayState === 'true' || !savedPlayState) {
-      window.addEventListener('click', handleFirstInteraction);
-      window.addEventListener('touchstart', handleFirstInteraction);
-    }
-
-    // If it was already playing in a previous session, try to resume
-    if (savedPlayState === 'true' && audioRef.current) {
-      audioRef.current.play()
-        .then(() => {
-          setIsPlaying(true);
-          setShowTooltip(false);
-        })
-        .catch(() => {
-          // If blocked, fallback to listening for interaction
-          window.addEventListener('click', handleFirstInteraction);
-          window.addEventListener('touchstart', handleFirstInteraction);
-        });
-    }
-
     // Clear tooltip after 10 seconds
     const tooltipTimer = setTimeout(() => {
       setShowTooltip(false);
     }, 10000);
 
     return () => {
-      window.removeEventListener('click', handleFirstInteraction);
-      window.removeEventListener('touchstart', handleFirstInteraction);
       clearTimeout(tooltipTimer);
     };
-  // eslint-disable-next-line react-hooks/exhaustive-deps -- mount-only setup
   }, []);
 
   // Update volume
@@ -133,14 +90,10 @@ export default function BackgroundMusic() {
     if (isPlaying) {
       audioRef.current.pause();
       setIsPlaying(false);
-      localStorage.setItem('bg-music-playing', 'false');
-      localStorage.setItem('bg-music-manually-paused', 'true');
     } else {
       audioRef.current.play()
         .then(() => {
           setIsPlaying(true);
-          localStorage.setItem('bg-music-playing', 'true');
-          localStorage.removeItem('bg-music-manually-paused');
           setShowTooltip(false);
         })
         .catch((err) => console.warn('Play error:', err));
@@ -255,7 +208,7 @@ export default function BackgroundMusic() {
         
         {/* Play Suggestion Tooltip */}
         {showTooltip && !isPlaying && !isExpanded && (
-          <div className="bg-[#004bff] text-white text-[11px] font-bold px-3 py-1.5 rounded-full shadow-lg shadow-[#004bff]/30 animate-bounce flex items-center gap-1.5 pointer-events-auto border border-white/20 select-none">
+          <div className="bg-[#004bff] text-white text-[11px] font-bold px-3 py-1.5 rounded-full shadow-lg shadow-[#004bff]/30 animate-bounce hidden md:flex items-center gap-1.5 pointer-events-auto border border-white/20 select-none">
             <span>🎵 Tap to enable background music</span>
             <button 
               onClick={(e) => { e.stopPropagation(); setShowTooltip(false); }}

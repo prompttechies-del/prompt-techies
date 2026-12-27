@@ -1,3 +1,4 @@
+import { AnswerSection } from '@/components/AnswerBox';
 import Footer from "@/components/Footer";
 import { buildMetadata } from '@/lib/seo';
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -42,6 +43,11 @@ export default function ProgramsPage() {
         <Breadcrumbs items={[{ name: "Programs" }]} />
         <CareerAccelerationSection />
       </div>
+
+      <AnswerSection
+        question="What programs does Prompt Techies offer students?"
+        answer="Prompt Techies offers programs that take students from learning to launching: AI and technology bootcamps, hackathons, career readiness and startup building. The startup roadmap has five stages: Discover, Validate, Build, Launch and Scale. You can join without a startup idea, from any college or branch."
+      />
       <VentureBuildingSection />
       <Faq items={programsFaqs} />
       <RelatedLinks links={[

@@ -62,6 +62,8 @@ export default function ServicesPage() {
       crumb="What We Offer"
       eyebrow="What we offer students & colleges"
       h1={<>Hackathons, Bootcamps &amp; <span className="text-[#004bff]">Startup Programs</span> for Students</>}
+      question="What does Prompt Techies do?"
+      answer="Prompt Techies is an edtech startup in Hyderabad that helps students learn AI and technology by building real projects. It runs hackathons, AI and technology bootcamps, the Innovation Summit, career-readiness programs, campus chapters with colleges, and the Startup Node program for student founders."
       intro={[
         'Prompt Techies is an edtech startup from Hyderabad building a student innovation ecosystem. We help students move beyond textbooks: learn emerging technologies, build real projects, compete at hackathons and turn ideas into startups.',
         'Our philosophy goes beyond earning certificates. Every program is about building something real, growing a strong portfolio and connecting with mentors, founders and opportunities.',

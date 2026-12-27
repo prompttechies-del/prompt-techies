@@ -25,9 +25,10 @@ export default function Faq({
           {title}
         </h2>
         <div className="flex flex-col gap-3">
-          {items.map((item) => (
+          {items.map((item, i) => (
             <details
               key={item.q}
+              open={i === 0}
               className="group rounded-2xl border border-white/10 bg-[#121212] px-6 open:border-[#004bff]/40"
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 min-h-14 text-left text-base font-semibold text-white [&::-webkit-details-marker]:hidden">

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import AnswerBox from '@/components/AnswerBox';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const GUIDE_PUBLISHED = '2026-12-21';
@@ -26,10 +27,7 @@ export default function GuideHeader({ crumb, eyebrow, h1, question, answer, intr
       <p className="text-sm text-gray-400 mb-8">
         By <Link href="/about" className="underline hover:text-white">Prompt Techies</Link> · Updated <time dateTime={updated}>{date}</time>
       </p>
-      <div className="p-6 lg:p-8 rounded-3xl bg-[#121212] border border-[#004bff]/40 max-w-3xl">
-        <h2 className="text-lg lg:text-xl font-bold mb-2">{question}</h2>
-        <p className="text-gray-200 leading-relaxed">{answer}</p>
-      </div>
+      <AnswerBox question={question} answer={answer} />
       <p className="text-lg text-gray-400 max-w-3xl mt-8">{intro}</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <Link href="/contact" className="inline-flex min-h-11 items-center px-6 rounded-full bg-[#004bff] font-semibold text-sm hover:bg-[#003cb3]">Plan an event at your college</Link>

@@ -51,3 +51,29 @@ Based in Hyderabad, Telangana; works with colleges across India.
 - [How to Organise a College Hackathon](https://prompttechies.in/how-to-organize-a-hackathon): 8-week timeline, team roles, judging criteria, checklist, sponsors
 - [Hackathons in Hyderabad](https://prompttechies.in/hackathons-in-hyderabad): where students can find hackathons in the city
 - [AI Tools for Students](https://prompttechies.in/ai-tools-for-students): 20 tools for study, coding, writing and presentations, plus responsible use
+
+## Common questions
+
+### Who organises hackathons for colleges in Hyderabad?
+Prompt Techies is a Hyderabad edtech startup that plans and runs hackathons for colleges in Hyderabad and across India. It handles the theme, problem statements, mentors, judging and the event day. Formats include campus hackathons, AI challenges, coding contests, beginner-friendly fresher hackathons and inter-college events.
+
+### Who runs AI workshops for colleges in Hyderabad?
+Prompt Techies, a Hyderabad edtech startup, runs hands-on AI workshops and bootcamps for engineering, degree, polytechnic and management colleges across India. Sessions are project-based, so every student builds something. Training & Placement Officers, HODs and student clubs can book by sharing the batch size, branches and preferred dates.
+
+### What does Prompt Techies do?
+Prompt Techies is an edtech startup in Hyderabad that helps students learn AI and technology by building real projects. It runs hackathons, AI and technology bootcamps, the Innovation Summit, career-readiness programs, campus chapters with colleges, and the Startup Node program for student founders.
+
+### What is a Prompt Techies campus chapter?
+A campus chapter is a partnership between Prompt Techies and a college or university that builds an innovation culture on campus. It can include AI and emerging-technology programs, bootcamps, hackathons, coding challenges, internship pathways and startup bootcamps, with mentorship and project-based learning for students.
+
+### How can companies partner with Prompt Techies?
+Companies can partner with Prompt Techies by sponsoring AI hackathons, running product workshops and bootcamps, supporting developer and API adoption programs, reaching students through university outreach, or hiring and offering internships. These programs connect companies with student developers, startups and educators in India.
+
+### What events does Prompt Techies run?
+Prompt Techies runs innovation summits, technical hackathons, AI and technology bootcamps, workshops and career-readiness programs for students. Colleges can ask the team to host an event on campus. New events are announced first on the Prompt Techies Instagram page.
+
+### What is Prompt Techies?
+Prompt Techies is an edtech startup based in Hyderabad, India, operated by PROMPTTECHIES PRIVATE LIMITED, an MSME-registered company. It helps students learn AI and modern technology by building real projects through hackathons, bootcamps, workshops, campus chapters and startup programs. Its founder and CEO is Saahil Zameer Shaik.
+
+### What programs does Prompt Techies offer students?
+Prompt Techies offers programs that take students from learning to launching: AI and technology bootcamps, hackathons, career readiness and startup building. The startup roadmap has five stages: Discover, Validate, Build, Launch and Scale. You can join without a startup idea, from any college or branch.

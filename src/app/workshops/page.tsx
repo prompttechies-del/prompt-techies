@@ -37,6 +37,8 @@ export default function WorkshopsPage() {
       crumb="Workshops"
       eyebrow="For TPOs, HODs, principals & student clubs"
       h1={<>AI Workshops &amp; Bootcamps for <span className="text-[#004bff]">Colleges</span></>}
+      question="Who runs AI workshops for colleges in Hyderabad?"
+      answer="Prompt Techies, a Hyderabad edtech startup, runs hands-on AI workshops and bootcamps for engineering, degree, polytechnic and management colleges across India. Sessions are project-based, so every student builds something. Training & Placement Officers, HODs and student clubs can book by sharing the batch size, branches and preferred dates."
       intro={[
         'Prompt Techies runs hands-on AI and emerging-technology workshops and bootcamps for colleges. Every session is project-based, so students leave with something they have built, not just notes.',
         'We work with Training & Placement Officers (TPOs), heads of department and student clubs to plan programs around your academic calendar and career goals.',
