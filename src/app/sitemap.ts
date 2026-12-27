@@ -19,6 +19,11 @@ const pages: [string, MetadataRoute.Sitemap[number]['changeFrequency'], number][
   ['/contact', 'yearly', 0.7],
   ['/faq', 'monthly', 0.6],
   ['/pitch', 'monthly', 0.5],
+  ['/hackathon-ideas', 'monthly', 0.8],
+  ['/final-year-ai-project-ideas', 'monthly', 0.8],
+  ['/ai-tools-for-students', 'monthly', 0.8],
+  ['/how-to-organize-a-hackathon', 'monthly', 0.8],
+  ['/hackathons-in-hyderabad', 'monthly', 0.8],
   ['/privacy-policy', 'yearly', 0.3],
   ['/terms', 'yearly', 0.3],
 ];

@@ -10,8 +10,8 @@ import Footer from "@/components/Footer";
 import {allPeopleSchemas, generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
 
 export const metadata = buildMetadata({
-  title: 'About Prompt Techies (PROMPTTECHIES PRIVATE LIMITED) | Mission & Vision',
-  description: 'Prompt Techies (PROMPTTECHIES PRIVATE LIMITED), Hyderabad, is a technology and innovation startup bridging academia and industry through AI and innovation.',
+  title: 'About Prompt Techies | Hyderabad EdTech Startup, Team & Mission',
+  description: 'Meet the team behind Prompt Techies (PROMPTTECHIES PRIVATE LIMITED), a Hyderabad edtech startup helping students and colleges build real AI and technology projects.',
   path: '/about',
   keywords: ['Prompt Techies Founder', 'Saahil Zameer Shaik', 'Student Innovation Ecosystem', 'Technology Community'],
 });
