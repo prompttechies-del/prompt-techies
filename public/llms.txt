@@ -50,6 +50,8 @@ Based in Hyderabad, Telangana; works with colleges across India.
 - [Final Year AI Project Ideas](https://prompttechies.in/final-year-ai-project-ideas): AI and ML projects with suggested stacks and data sources
 - [How to Organise a College Hackathon](https://prompttechies.in/how-to-organize-a-hackathon): 8-week timeline, team roles, judging criteria, checklist, sponsors
 - [Hackathons in Hyderabad](https://prompttechies.in/hackathons-in-hyderabad): where students can find hackathons in the city
+- [Smart India Hackathon Preparation](https://prompttechies.in/smart-india-hackathon-preparation): team rules, SPOC process, idea PPT slides, finale checklist
+- [Prompt Engineering for Beginners](https://prompttechies.in/prompt-engineering-for-beginners): 7 techniques with examples, student prompts, exercises
 - [AI Tools for Students](https://prompttechies.in/ai-tools-for-students): 20 tools for study, coding, writing and presentations, plus responsible use
 
 ## Common questions

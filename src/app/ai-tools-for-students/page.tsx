@@ -68,6 +68,7 @@ export default function Page() {
       cta={{ title: 'Learn AI the hands-on way', text: 'Prompt Techies runs practical AI workshops at colleges: prompt engineering, AI-assisted coding and building real projects.' }}
       related={[
         { href: '/final-year-ai-project-ideas', label: 'Final year AI project ideas' },
+        { href: '/prompt-engineering-for-beginners', label: 'Prompt engineering for beginners' },
         { href: '/hackathon-ideas', label: '50+ hackathon ideas' },
         { href: '/programs', label: 'Our AI programs' },
       ]}

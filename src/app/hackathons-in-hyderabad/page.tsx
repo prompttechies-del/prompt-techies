@@ -54,6 +54,7 @@ export default function Page() {
         { href: '/events', label: 'Our events' },
         { href: '/hackathon-ideas', label: '50+ hackathon ideas' },
         { href: '/how-to-organize-a-hackathon', label: 'How to organise a hackathon' },
+        { href: '/smart-india-hackathon-preparation', label: 'Smart India Hackathon preparation' },
       ]}
     />
   );

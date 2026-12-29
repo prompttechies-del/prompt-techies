@@ -75,6 +75,7 @@ export default function Page() {
         { href: '/hackathons', label: 'Our hackathons' },
         { href: '/hackathon-ideas', label: '50+ hackathon ideas' },
         { href: '/hackathons-in-hyderabad', label: 'Hackathons in Hyderabad' },
+        { href: '/smart-india-hackathon-preparation', label: 'Smart India Hackathon preparation' },
       ]}
     />
   );
