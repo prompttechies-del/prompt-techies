@@ -24,6 +24,8 @@ const pages: [string, MetadataRoute.Sitemap[number]['changeFrequency'], number][
   ['/ai-tools-for-students', 'monthly', 0.8],
   ['/how-to-organize-a-hackathon', 'monthly', 0.8],
   ['/hackathons-in-hyderabad', 'monthly', 0.8],
+  ['/smart-india-hackathon-preparation', 'monthly', 0.8],
+  ['/prompt-engineering-for-beginners', 'monthly', 0.8],
   ['/privacy-policy', 'yearly', 0.3],
   ['/terms', 'yearly', 0.3],
 ];

@@ -72,6 +72,7 @@ export default function Page() {
         { href: '/hackathon-ideas', label: '50+ hackathon ideas' },
         { href: '/ai-tools-for-students', label: 'Best AI tools for students' },
         { href: '/how-to-organize-a-hackathon', label: 'How to organise a hackathon' },
+        { href: '/prompt-engineering-for-beginners', label: 'Prompt engineering for beginners' },
       ]}
     />
   );

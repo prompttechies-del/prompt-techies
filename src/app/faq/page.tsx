@@ -7,9 +7,9 @@ import { buildMetadata } from '@/lib/seo';
 import { generateWebPageSchema, generateBreadcrumbSchema } from '@/data/seoData';
 
 export const metadata = buildMetadata({
-  title: 'FAQs | Prompt Techies Programs, Events & Partnerships',
+  title: 'Prompt Techies FAQ: How to Join, Events & College Tie-Ups',
   description:
-    'Answers to common questions about Prompt Techies: who can join, how to register, campus and corporate partnerships, location and response time.',
+    'Who can join Prompt Techies, how to register for hackathons and AI workshops, how colleges can partner with us, and where to find us in Hyderabad.',
   path: '/faq',
 });
 
